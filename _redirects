@@ -1,23 +1,20 @@
-# 20 Dec 2026: posts offline pending rewrite
-/blog/how-sterling-got-breached-2026-04 /research 302
-/blog/how-sterling-got-breached-2026-04.html /research 302
-/blog/sterling-bank-sme-lesson-2026-04 /research 302
-/blog/sterling-bank-sme-lesson-2026-04.html /research 302
-/blog/nigerian-attack-surface-2026-04 /research 302
-/blog/nigerian-attack-surface-2026-04.html /research 302
-/blog/first-10-fixes-nigerian-website-security-2026 /research 302
-/blog/first-10-fixes-nigerian-website-security-2026.html /research 302
-# Block sensitive paths
-/.env 404
-/.git/* 404  
-/.env.* 404
-/wp-admin 404
-/wp-login.php 404
-/config.php 404
-/admin/config.php 404
-/.DS_Store 404
-/.htaccess 404
-/server-status 404
-
-# Existing redirect
-https://securva-net.pages.dev/* https://securva.net/:splat 301
+# 20 Dec 2026: Securva rebuilt as a research site. Old pages are parked in drafts/.
+/research/disclosures /#log 301
+/research/disclosures.html /#log 301
+/research /reports/nigeria-2026-11/ 301
+/research/ /reports/nigeria-2026-11/ 301
+/research/index.html /reports/nigeria-2026-11/ 301
+/book /contact/ 301
+/book/ /contact/ 301
+/book/* /contact/ 301
+/mcp-top-10 / 301
+/mcp-top-10/* / 301
+/snapshot / 301
+/snapshot.html / 301
+/snapshot/* / 301
+/checklist / 301
+/checklist.html / 301
+/vendor-check / 301
+/vendor-check.html / 301
+/blog / 301
+/blog/* / 301

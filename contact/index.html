@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Securva</title>
+<meta name="description" content="Tell us what you are working on. Kingsley replies within 3 working days.">
+
+<link rel="canonical" href="https://securva.net/contact/">
+<meta property="og:title" content="Contact | Securva">
+<meta property="og:description" content="Tell us what you are working on. Kingsley replies within 3 working days.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://securva.net/contact/">
+<meta name="theme-color" content="#0C0B0A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F4F0E6'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='44' text-anchor='middle' fill='%2318160F'%3ES%3C/text%3E%3Crect x='12' y='52' width='40' height='3' fill='%23B3261E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="mark" href="/">securv<i>a</i></a>
+  <nav class="nav" aria-label="Main"><a href="/#log">The log</a><a href="/how-we-work/">How we work</a><a href="/contact/" aria-current="page">Contact</a></nav>
+</header>
+
+<main class="sec" style="border-top:0">
+  <div class="eyebrow rise">Contact</div>
+  <h1 class="rise d1" style="font-size:clamp(42px,6.5vw,80px);margin:16px 0 22px">Tell us what <em>you are working on.</em></h1>
+  <p class="lede rise d2">A security fix you want a second pair of eyes on, a question about one of our findings, or something else. Kingsley reads every message and replies within 3 working days. If there is a fit, we will say so and quote; if there is not, we will say that too.</p>
+  <form class="form rise d3" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="098e89e5-22db-4cde-92b4-c1ebd8125940">
+    <input type="hidden" name="subject" value="Securva - new message">
+    <input type="hidden" name="from_name" value="Securva contact form">
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+    <div class="field"><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+    <div class="field"><label for="org">Company or project <span class="small">(optional)</span></label><input id="org" name="company" autocomplete="organization"></div>
+    <div class="field"><label for="msg">What do you need?</label><textarea id="msg" name="message" required></textarea></div>
+    <button class="btn" type="submit" id="send">Send message</button>
+    <p class="small" style="margin-top:14px">We use your details only to reply. No mailing list. See our <a href="/privacy">privacy notice</a>.</p>
+  </form>
+  <div class="note-ok" id="ok">Thank you. Your message is in. Kingsley will reply within 3 working days.</div>
+  <div class="note-err" id="err">That did not send. Please email <a href="mailto:hello@securva.net">hello@securva.net</a> instead.</div>
+</main>
+<script>
+(function(){var f=document.getElementById('contact-form'),b=document.getElementById('send'),ok=document.getElementById('ok'),er=document.getElementById('err');if(!f)return;
+f.addEventListener('submit',function(e){e.preventDefault();er.classList.remove('show');b.disabled=true;b.textContent='Sending...';
+fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){if(r.ok){f.style.display='none';ok.classList.add('show');}else{throw 0;}}).catch(function(){b.disabled=false;b.textContent='Send message';er.classList.add('show');});});})();
+</script>
+<footer class="foot">
+  <div>Securva is the security practice of <a href="https://blessedops.com" rel="noopener">BlessedOps Group</a>, led by <a href="https://babakizo.com" rel="noopener">Kingsley Olukanni</a>. <a href="https://pejji.com" rel="noopener">Pejji</a> is our sister web agency.</div>
+  <div><a href="mailto:hello@securva.net">hello@securva.net</a> &middot; <a href="/privacy">Privacy</a></div>
+</footer>
+</div>
+</body>
+</html>

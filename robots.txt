@@ -1,5 +1,5 @@
 # Securva - https://securva.net
-# Public security tooling and audits for Nigerian SMEs
+# Security research: the gaps security fixes leave behind
 
 User-agent: *
 Allow: /

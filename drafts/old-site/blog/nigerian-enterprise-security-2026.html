@@ -9,14 +9,10 @@
     <meta property="og:description" content="Securva scanned 4,336 subdomains across 20 major Nigerian enterprises. 64% lack HSTS protection and most have gaps that put customer data at risk.">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Securva">
-    <meta property="og:image" content="https://securva.net/images/og-blog-default.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
     <meta property="og:url" content="https://securva.net/blog/nigerian-enterprise-security-2026.html">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="We Scanned 20 Nigerian Enterprises. 64% Lack Basic Security Headers.">
     <meta name="twitter:description" content="Securva scanned 4,336 subdomains across 20 major Nigerian enterprises. 64% lack HSTS protection and most have gaps that put customer data at risk.">
-    <meta name="twitter:image" content="https://securva.net/images/og-blog-default.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@400;500;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
@@ -69,6 +65,7 @@
     .snav__menu a:hover{color:var(--text,#F0EDF7);text-decoration:none}
     .snav__cta{background:var(--accent,#7B68EE);color:#fff;padding:9px 15px;border-radius:9px;font-weight:700;font-size:0.78rem;white-space:nowrap}
     .snav__cta:hover{opacity:.9;color:#fff}
+    .snav__menu a.snav__cta{color:#fff}
     .snav__burger{display:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:42px;height:42px;background:transparent;border:1px solid var(--border,#1a1a30);border-radius:9px;cursor:pointer;padding:0;flex-shrink:0}
     .snav__burger span{display:block;width:20px;height:2px;background:var(--text,#F0EDF7);border-radius:2px;transition:transform .25s,opacity .25s}
     .snav__burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -90,12 +87,10 @@
       </button>
       <div class="snav__menu" id="snav-menu">
         <a href="/#scanner">Scan</a>
-        <a href="/snapshot">Snapshot</a>
-        <a href="/vendor-check">Vendors</a>
         <a href="/research/">Research</a>
         <a href="/mcp-top-10/">MCP Top 10</a>
         <a href="/research/disclosures">Disclosures</a>
-        <a href="/blog/">Blog</a>
+        <a href="/#blog">Blog</a>
         <a href="/book" class="snav__cta">Free security review</a>
       </div>
     </nav>
@@ -121,7 +116,7 @@
 
         <p>We decided to find out.</p>
 
-        <p>Our research team at Securva ran a Phase 1 DNS infrastructure mapping across 20 major Nigerian organizations spanning banking, telecommunications, fintech, e-commerce, and government. The results were sobering: nearly two-thirds of the live hosts we discovered are missing a basic security header that has been an industry standard for over a decade.</p>
+        <p>At Securva ran a Phase 1 DNS infrastructure mapping across 20 major Nigerian organizations spanning banking, telecommunications, fintech, e-commerce, and government. The results were sobering: nearly two-thirds of the live hosts we discovered are missing a basic security header that has been an industry standard for over a decade.</p>
 
         <p>This is not a theoretical risk. It is a measurable, fixable gap, and it affects some of the biggest names in the Nigerian digital economy.</p>
 
@@ -241,7 +236,7 @@
 
         <p>Here is the uncomfortable truth: <strong>missing HSTS headers and misconfigured servers are exactly the kind of "inappropriate technical measures" that draw regulatory attention</strong>. If a data breach occurs and an investigation reveals that basic, well-known security controls were not in place, the organization's compliance posture becomes very difficult to defend.</p>
 
-        <p>The fines under NDPA can reach up to 2% of annual gross revenue or 10 million naira (whichever is greater) for data controllers. For a major Nigerian bank or telco, 2% of gross revenue is not a rounding error.</p>
+        <p>The fines under NDPA can reach up to the greater of 10 million naira or 2% of annual gross revenue for data controllers of major importance (the greater of 2 million naira or 2% for others). For a major Nigerian bank or telco, 2% of gross revenue is not a rounding error.</p>
 
         <p>Beyond fines, there is reputational damage. Nigerian consumers are becoming more aware of data privacy. A headline reading "Bank X exposed customer data because it forgot to enable a basic security setting" is the kind of story that moves accounts.</p>
 
@@ -279,7 +274,7 @@
 
         <div class="disclaimer">
             <h3>Ethical Disclaimer</h3>
-            <p>This research was conducted by the Securva Research Team as part of our ongoing Nigerian Digital Infrastructure Security series. All scanning was performed passively against publicly accessible infrastructure. No exploitation or unauthorized access was attempted. No vulnerabilities were probed. Organizations are not identified alongside specific vulnerabilities. The goal of this research is to raise awareness and help Nigerian businesses improve their security posture.</p>
+            <p>This research was conducted by the Securva as part of our ongoing Nigerian Digital Infrastructure Security series. All scanning was performed passively against publicly accessible infrastructure. No exploitation or unauthorized access was attempted. No vulnerabilities were probed. Organizations are not identified alongside specific vulnerabilities. The goal of this research is to raise awareness and help Nigerian businesses improve their security posture.</p>
         </div>
     </article>
 </body>

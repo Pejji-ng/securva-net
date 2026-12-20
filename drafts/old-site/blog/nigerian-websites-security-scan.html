@@ -9,14 +9,10 @@
     <meta property="og:description" content="Most Nigerian business websites are missing basic security headers. We scanned 50 and here is what we found.">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Securva">
-    <meta property="og:image" content="https://securva.net/images/og-blog-default.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
     <meta property="og:url" content="https://securva.net/blog/nigerian-websites-security-scan.html">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="We scanned 50 Nigerian business websites. 43 scored F.">
     <meta name="twitter:description" content="Most Nigerian business websites are missing basic security headers. We scanned 50 and here is what we found.">
-    <meta name="twitter:image" content="https://securva.net/images/og-blog-default.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@400;500;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
@@ -56,6 +52,7 @@
     .snav__menu a:hover{color:var(--text,#F0EDF7);text-decoration:none}
     .snav__cta{background:var(--accent,#7B68EE);color:#fff;padding:9px 15px;border-radius:9px;font-weight:700;font-size:0.78rem;white-space:nowrap}
     .snav__cta:hover{opacity:.9;color:#fff}
+    .snav__menu a.snav__cta{color:#fff}
     .snav__burger{display:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:42px;height:42px;background:transparent;border:1px solid var(--border,#1a1a30);border-radius:9px;cursor:pointer;padding:0;flex-shrink:0}
     .snav__burger span{display:block;width:20px;height:2px;background:var(--text,#F0EDF7);border-radius:2px;transition:transform .25s,opacity .25s}
     .snav__burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -77,12 +74,10 @@
       </button>
       <div class="snav__menu" id="snav-menu">
         <a href="/#scanner">Scan</a>
-        <a href="/snapshot">Snapshot</a>
-        <a href="/vendor-check">Vendors</a>
         <a href="/research/">Research</a>
         <a href="/mcp-top-10/">MCP Top 10</a>
         <a href="/research/disclosures">Disclosures</a>
-        <a href="/blog/">Blog</a>
+        <a href="/#blog">Blog</a>
         <a href="/book" class="snav__cta">Free security review</a>
       </div>
     </nav>
@@ -117,7 +112,7 @@
 
         <p>We didn't try to hack anything. We checked publicly visible information that any browser can see: HTTP security headers. These are instructions your website sends to browsers telling them how to behave securely.</p>
 
-        <p>Specifically, we checked for 7 security headers and 2 NDPA compliance indicators:</p>
+        <p>Specifically, we checked for 6 security headers and 2 NDPA compliance indicators:</p>
 
         <ul>
             <li><strong>Content-Security-Policy (CSP)</strong> prevents hackers from injecting malicious scripts into your pages</li>
@@ -126,8 +121,8 @@
             <li><strong>X-Content-Type-Options</strong> prevents browsers from misinterpreting file types</li>
             <li><strong>Referrer-Policy</strong> controls what information leaks when visitors click links</li>
             <li><strong>Permissions-Policy</strong> blocks websites from accessing your camera, microphone, and location without permission</li>
-            <li><strong>Cookie consent</strong> required by NDPA Section 25</li>
-            <li><strong>Privacy policy page</strong> required by NDPA Sections 26-27</li>
+            <li><strong>Cookie consent</strong> expected under NDPC GAID 2025 (Article 19)</li>
+            <li><strong>Privacy policy page</strong> required by NDPA Section 27</li>
         </ul>
 
         <h2>What we found</h2>
@@ -148,9 +143,8 @@
         <p>You might think "I'm just a small salon" or "my website only shows my menu." But here's what an F-grade website means for your business:</p>
 
         <ul>
-            <li><strong>Your customers' data is at risk.</strong> Without CSP, an attacker can steal form submissions, including names, phone numbers, and emails.</li>
+            <li><strong>Your customers' data is at risk.</strong> Without CSP, nothing limits what an injected script can do, including reading form submissions with names, phone numbers, and emails.</li>
             <li><strong>You're not NDPA compliant.</strong> The Nigeria Data Protection Act requires businesses to protect personal data. Missing security headers is a failure to implement "appropriate technical measures."</li>
-            <li><strong>Google notices.</strong> Chrome flags insecure sites. Search rankings drop. Customers see warnings and leave.</li>
             <li><strong>You look unprofessional.</strong> Any security-aware customer or partner can check your headers in 5 seconds. A tech-savvy investor checking your site before a meeting will see the gaps.</li>
         </ul>
 
@@ -161,7 +155,7 @@
         <p>Here's what a properly secured website looks like:</p>
 
         <ul>
-            <li>All 7 security headers present and configured correctly</li>
+            <li>All 6 security headers present and configured correctly</li>
             <li>Cookie consent banner for NDPA compliance</li>
             <li>Privacy policy page with data subject contact information</li>
             <li>SSL certificate active and enforced</li>
@@ -173,7 +167,7 @@
             <a href="/" class="cta-link">Scan now on Securva</a>
         </div>
 
-        <p>If your site scores below a B, you should fix it. If you don't know how, <a href="https://wa.me/15873201360?text=Hi!%20I%20scanned%20my%20site%20on%20Securva%20and%20need%20help." style="color:var(--accent)">Pejji builds secure websites</a> with all of this included from day one.</p>
+        <p>If your site scores below a B, you should fix it. If you don't know how, <a href="https://wa.me/2349044526924?text=Hi!%20I%20scanned%20my%20site%20on%20Securva%20and%20need%20help." style="color:var(--accent)">Pejji builds secure websites</a> with all of this included from day one.</p>
     </article>
 </body>
 </html>

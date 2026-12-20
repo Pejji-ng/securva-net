@@ -4,7 +4,7 @@
 # tooling), then runs the Securva check on exactly those files. A failed check fails the build.
 set -e
 rm -rf dist && mkdir dist
-tar --exclude=./.git --exclude=./.github --exclude=./.securva --exclude=./dist --exclude=./worker --exclude=./drafts --exclude=./snapshot/webhooks --exclude=./snapshot/scanner \
+tar --exclude=./.git --exclude=./.github --exclude=./.securva --exclude=./dist --exclude=./worker --exclude=./drafts --exclude=./functions --exclude=./content --exclude=./snapshot \
     --exclude=./snapshot/docs --exclude=./snapshot/pdf-template --exclude=./snapshot/sample \
     --exclude='./README*' --exclude='*.md' --exclude='./.gitignore' --exclude='./CLAUDE*' -cf - . | tar -xf - -C dist
 python3 .securva/check.py dist --site "${CF_PAGES_URL:-local}"

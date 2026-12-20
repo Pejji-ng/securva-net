@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How we work | Securva</title>
+<meta name="description" content="How Securva finds and reports security gaps: our own lab copies, private reports, credit through the maintainers.">
+
+<link rel="canonical" href="https://securva.net/how-we-work/">
+<meta property="og:title" content="How we work | Securva">
+<meta property="og:description" content="How Securva finds and reports security gaps: our own lab copies, private reports, credit through the maintainers.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://securva.net/how-we-work/">
+<meta name="theme-color" content="#0C0B0A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F4F0E6'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='44' text-anchor='middle' fill='%2318160F'%3ES%3C/text%3E%3Crect x='12' y='52' width='40' height='3' fill='%23B3261E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="mark" href="/">securv<i>a</i></a>
+  <nav class="nav" aria-label="Main"><a href="/#log">The log</a><a href="/how-we-work/" aria-current="page">How we work</a><a href="/contact/">Contact</a></nav>
+</header>
+
+<main class="sec" style="border-top:0">
+  <div class="eyebrow rise">How we work</div>
+  <h1 class="rise d1" style="font-size:clamp(42px,6.5vw,80px);margin:16px 0 26px">Careful, private, <em>and on the record.</em></h1>
+  <div class="prose rise d2">
+    <p class="lede">Most security bugs we find are not new ideas. They are the places a fix did not reach. Here is how we look for them, and the rules we keep while we do.</p>
+    <h2>What we look at</h2>
+    <p>Published security fixes in widely used software: open-source libraries, developer tools, AI coding assistants and self-hosted servers. We read what a fix changed, then test the paths it did not change.</p>
+    <h2>The rules we keep</h2>
+    <ul class="rules">
+      <li>We test only on our own copies of the software, never on someone else's live systems without written permission.</li>
+      <li>We report privately to the maintainers first and give them time to fix.</li>
+      <li>Nothing is public until the maintainers publish their own advisory.</li>
+      <li>We publish what was fixed and why it matters, never a recipe for attacking people who have not updated.</li>
+      <li>Credit comes from the maintainers, so every claim on this site links to their advisory.</li>
+    </ul>
+    <h2>Who does the work</h2>
+    <p>Securva is led by <a href="https://babakizo.com">Kingsley Olukanni</a>, based in Calgary. Securva is the security practice of BlessedOps Group. Our sister agency <a href="https://pejji.com">Pejji</a> builds websites, and every Pejji site is checked by us before it goes live.</p>
+    <h2>Also on file</h2>
+    <p>Credited work that is not a CVE: a lakeFS advisory (GHSA-rvpg-h9qr-f9mw, High 7.7, no CVE assigned yet), an MCP Go SDK advisory, and hardening work with Open WebUI.</p>
+    <p>A dated research report: <a href="/reports/nigeria-2026-11/">Nigerian enterprise web security, November 2026</a>.</p>
+  </div>
+</main>
+<footer class="foot">
+  <div>Securva is the security practice of <a href="https://blessedops.com" rel="noopener">BlessedOps Group</a>, led by <a href="https://babakizo.com" rel="noopener">Kingsley Olukanni</a>. <a href="https://pejji.com" rel="noopener">Pejji</a> is our sister web agency.</div>
+  <div><a href="mailto:hello@securva.net">hello@securva.net</a> &middot; <a href="/privacy">Privacy</a></div>
+</footer>
+</div>
+</body>
+</html>
