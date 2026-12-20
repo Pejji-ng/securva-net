@@ -1,3 +1,12 @@
+# 20 Dec 2026: posts offline pending rewrite
+/blog/how-sterling-got-breached-2026-04 /research 302
+/blog/how-sterling-got-breached-2026-04.html /research 302
+/blog/sterling-bank-sme-lesson-2026-04 /research 302
+/blog/sterling-bank-sme-lesson-2026-04.html /research 302
+/blog/nigerian-attack-surface-2026-04 /research 302
+/blog/nigerian-attack-surface-2026-04.html /research 302
+/blog/first-10-fixes-nigerian-website-security-2026 /research 302
+/blog/first-10-fixes-nigerian-website-security-2026.html /research 302
 # Block sensitive paths
 /.env 404
 /.git/* 404  

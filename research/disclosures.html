@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Securva Research - Security Disclosures &amp; CVEs</title>
-    <meta name="description" content="Real vulnerabilities Securva found and responsibly disclosed in widely-used open-source software (Gitea, File Browser, OpenBao, Canonical LXD, Incus). Maintainer-confirmed. The work behind the audits.">
+    <meta name="description" content="Real vulnerabilities Securva found and responsibly disclosed in widely-used open-source software (Amazon Q Developer, Canonical LXD, Incus, File Browser, Gitea, OpenBao, PyJWT, form-data). Maintainer-confirmed. The work behind the audits.">
     <meta property="og:title" content="Securva - Security Disclosures &amp; CVEs">
-    <meta property="og:description" content="Real, maintainer-confirmed vulnerabilities we found in software with 500M+ downloads. What is hiding in your systems?">
+    <meta property="og:description" content="Real, maintainer-confirmed vulnerabilities we found in widely used software: 8 published CVEs, 4 rated High. What is hiding in your systems?">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://securva.net/research/disclosures.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -197,9 +197,43 @@
       <h1 style="font-size:2.5rem;line-height:1.1;margin:0 0 16px">Vulnerabilities we found in software <span style="color:var(--accent)">the world runs on</span></h1>
       <p style="font-size:1.15rem;color:var(--muted);line-height:1.6;max-width:660px;margin:0 0 28px">Real bugs, found, reproduced from scratch, and responsibly disclosed. Confirmed by the maintainers themselves. This is the work behind the audits, not marketing.</p>
       <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px">
-        <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 22px"><div style="font-size:1.8rem;font-weight:800;color:var(--accent)">5</div><div style="font-size:0.8rem;color:var(--muted)">maintainer-confirmed</div></div>
-        <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 22px"><div style="font-size:1.8rem;font-weight:800;color:var(--accent)">500M+</div><div style="font-size:0.8rem;color:var(--muted)">combined downloads</div></div>
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 22px"><div style="font-size:1.8rem;font-weight:800;color:var(--accent)">8</div><div style="font-size:0.8rem;color:var(--muted)">published CVEs</div></div>
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 22px"><div style="font-size:1.8rem;font-weight:800;color:var(--accent)">4</div><div style="font-size:0.8rem;color:var(--muted)">rated High</div></div>
         <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 22px"><div style="font-size:1.8rem;font-weight:800;color:var(--accent)">100%</div><div style="font-size:0.8rem;color:var(--muted)">responsible disclosure</div></div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px 26px;margin-bottom:20px">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:14px">
+          <div style="font-family:var(--mono);font-size:0.8rem;color:var(--muted);letter-spacing:0.04em"><a href="https://github.com/aws/language-servers/security/advisories/GHSA-m5cv-9xgc-5v4v" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none">CVE-2026-137935 &middot; GHSA-m5cv-9xgc-5v4v &#8599;</a></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <span style="font-family:var(--mono);font-size:0.72rem;font-weight:700;color:var(--red);border:1px solid var(--red);border-radius:20px;padding:3px 11px">High 7.8</span>
+            <span style="font-family:var(--mono);font-size:0.72rem;font-weight:700;color:var(--green);border:1px solid var(--green);border-radius:20px;padding:3px 11px">Published &middot; CVE assigned</span>
+          </div>
+        </div>
+        <div style="font-size:0.82rem;color:var(--accent);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:4px">Amazon Q Developer (Language Servers for AWS)</div>
+        <h3 style="font-size:1.45rem;line-height:1.25;margin:0 0 14px;color:var(--text)">An AI coding assistant's file tools could silently write outside the workspace</h3>
+        <p style="color:var(--muted);margin:0 0 16px;line-height:1.6">The agentic chat file tools in Language Servers for AWS, which power Amazon Q Developer, followed a dangling symlink and created or overwrote files outside the workspace trust boundary without asking. An incomplete fix of CVE-2026-12958. AWS confirmed it, fixed it in language server 1.74.0, and published the advisory with our credit.</p>
+        <div style="display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:14px">
+          <div><div style="font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em">Reach</div><div style="font-weight:700;color:var(--text);font-size:1.05rem">AI coding assistant</div></div>
+          <div><div style="font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em">Weakness</div><div style="font-weight:700;color:var(--text);font-size:1.05rem">CWE-61 (symlink)</div></div>
+          <div style="flex:1;min-width:200px"><div style="font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em">Our role</div><div style="color:var(--text);font-size:0.95rem">Found the gap the earlier fix missed, reproduced it, and reported it through the AWS vulnerability disclosure programme. Credited as finder.</div></div>
+        </div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px 26px;margin-bottom:20px">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:14px">
+          <div style="font-family:var(--mono);font-size:0.8rem;color:var(--muted);letter-spacing:0.04em"><a href="https://github.com/form-data/form-data/security/advisories/GHSA-wxgx-7vwv-qx7f" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none">CVE-2026-145492 &middot; GHSA-wxgx-7vwv-qx7f &#8599;</a></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <span style="font-family:var(--mono);font-size:0.72rem;font-weight:700;color:var(--amber);border:1px solid var(--amber);border-radius:20px;padding:3px 11px">Moderate 5.3</span>
+            <span style="font-family:var(--mono);font-size:0.72rem;font-weight:700;color:var(--green);border:1px solid var(--green);border-radius:20px;padding:3px 11px">Published &middot; CVE assigned</span>
+          </div>
+        </div>
+        <div style="font-size:0.82rem;color:var(--accent);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:4px">form-data (Node.js)</div>
+        <h3 style="font-size:1.45rem;line-height:1.25;margin:0 0 14px;color:var(--text)">Unescaped multipart headers allowed CRLF injection</h3>
+        <p style="color:var(--muted);margin:0 0 16px;line-height:1.6">The form-data library did not escape a part's Content-Type or custom header names and values, so attacker-influenced input could inject extra headers or parts into a multipart request. An incomplete fix of CVE-2026-12143.</p>
+        <div style="display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:14px">
+          <div><div style="font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em">Reach</div><div style="font-weight:700;color:var(--text);font-size:1.05rem">Widely used npm library</div></div>
+          <div><div style="font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em">Weakness</div><div style="font-weight:700;color:var(--text);font-size:1.05rem">CWE-93 (CRLF)</div></div>
+          <div style="flex:1;min-width:200px"><div style="font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em">Our role</div><div style="color:var(--text);font-size:0.95rem">Independently found and reported it. Co-credited on the published advisory alongside other researchers who reported the same issue.</div></div>
+        </div>
       </div>
       <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px 26px;margin-bottom:20px">
         <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:14px">
@@ -240,7 +274,7 @@
           <div style="font-family:var(--mono);font-size:0.8rem;color:var(--muted);letter-spacing:0.04em"><a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-3pww-vcvm-3gmj" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none">CVE-2026-27761 &middot; GHSA-3pww-vcvm-3gmj &#8599;</a></div>
           <div style="display:flex;gap:8px;flex-wrap:wrap">
             <span style="font-family:var(--mono);font-size:0.72rem;font-weight:700;color:var(--amber);border:1px solid var(--amber);border-radius:20px;padding:3px 11px">Moderate 4.3</span>
-            <span style="font-family:var(--mono);font-size:0.72rem;font-weight:700;color:var(--green);border:1px solid var(--green);border-radius:20px;padding:3px 11px">Accepted &middot; CVE assigned</span>
+            <span style="font-family:var(--mono);font-size:0.72rem;font-weight:700;color:var(--green);border:1px solid var(--green);border-radius:20px;padding:3px 11px">Published &middot; CVE assigned</span>
           </div>
         </div>
         <div style="font-size:0.82rem;color:var(--accent);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:4px">Gitea</div>
@@ -286,10 +320,6 @@
           <div style="flex:1;min-width:200px"><div style="font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em">Our role</div><div style="color:var(--text);font-size:0.95rem">Found via cross-fork watch, independently reproduced, and responsibly disclosed. Published as CVE-2026-63131, credited to us.</div></div>
         </div>
       </div>
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px 24px;margin-top:6px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
-        <div style="font-family:var(--mono);font-size:0.72rem;font-weight:700;color:var(--green);border:1px solid var(--green);border-radius:20px;padding:3px 11px">Paid bounty</div>
-        <div style="flex:1;min-width:220px"><span style="color:var(--text);font-weight:600">Critical-severity finding, responsibly disclosed and rewarded.</span> <span style="color:var(--muted)">Part of ongoing live bug-bounty research alongside the open-source disclosures above.</span></div>
-      </div>
       <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px 26px;margin-top:20px">
         <div style="font-family:var(--mono);font-size:0.78rem;color:var(--accent);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:10px">The next frontier we secure</div>
         <h3 style="font-size:1.45rem;line-height:1.25;margin:0 0 14px;color:var(--text)">AI-Agent and MCP Security</h3>
@@ -302,7 +332,7 @@
         <a href="/snapshot" style="display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:13px 26px;border-radius:30px;text-decoration:none">Get your Securva Snapshot</a>
         <a href="mailto:hello@securva.net" style="display:inline-block;margin-left:10px;color:var(--accent);font-weight:600;padding:13px 4px;text-decoration:none">or email us</a>
       </div>
-      <p style="color:var(--muted);font-size:0.85rem;margin-top:24px;line-height:1.6">Disclosure note: all testing was performed on our own self-hosted copies of this open-source software. We never test third-party systems without authorization. CVE identifiers are assigned by the maintainers after a fix ships; this page is updated as each advisory publishes.</p>
+      <p style="color:var(--muted);font-size:0.85rem;margin-top:24px;line-height:1.6">Disclosure note: all testing was performed on our own self-hosted copies of this open-source software. We never test third-party systems without authorization. CVE identifiers are assigned through each project's advisory process; this page is updated as each advisory publishes. Also credited, not counted as CVEs: lakeFS GHSA-rvpg-h9qr-f9mw (High 7.7, no CVE assigned yet), an MCP Go SDK advisory, and Open WebUI hardening work.</p>
     </div>
     <footer class="footer">
         <p>Securva Research &middot; Built by <a href="/">Securva</a> at <a href="https://pejji.com">Pejji Agency</a> &middot; <a href="mailto:hello@securva.net">hello@securva.net</a></p>
