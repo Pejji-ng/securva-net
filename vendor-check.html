@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Securva Vendor Sweep | NRS TIN Verification for Nigerian Businesses</title>
-    <meta name="description" content="Verify every vendor on your payables list against the National Revenue Service register. Pre-flight compliance check before your next payment run. From ₦99,000.">
-    <meta property="og:title" content="Securva Vendor Sweep | NRS TIN Verification">
-    <meta property="og:description" content="Verify your vendor list against the NRS register. Clean compliance report you can show your auditor. From ₦99,000.">
+    <title>Vendor Sweep is paused | Securva</title>
+    <meta name="robots" content="noindex">
+    <meta name="description" content="Securva Vendor Sweep is paused while we update it.">
+    <meta property="og:title" content="Vendor Sweep is paused | Securva">
+    <meta property="og:description" content="Securva Vendor Sweep is paused while we update it.">
     <meta property="og:type" content="product">
     <meta property="og:url" content="https://securva.net/vendor-check">
     <meta property="og:image" content="https://securva.net/images/og-snapshot.png">
@@ -123,6 +124,7 @@
     .snav__menu a:hover{color:var(--text,#F0EDF7);text-decoration:none}
     .snav__cta{background:var(--accent,#7B68EE);color:#fff;padding:9px 15px;border-radius:9px;font-weight:700;font-size:0.78rem;white-space:nowrap}
     .snav__cta:hover{opacity:.9;color:#fff}
+    .snav__menu a.snav__cta{color:#fff}
     .snav__burger{display:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:42px;height:42px;background:transparent;border:1px solid var(--border,#1a1a30);border-radius:9px;cursor:pointer;padding:0;flex-shrink:0}
     .snav__burger span{display:block;width:20px;height:2px;background:var(--text,#F0EDF7);border-radius:2px;transition:transform .25s,opacity .25s}
     .snav__burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -145,7 +147,6 @@
       <div class="snav__menu" id="snav-menu">
         <a href="/#scanner">Scan</a>
         <a href="/snapshot">Snapshot</a>
-        <a href="/vendor-check">Vendors</a>
         <a href="/research/">Research</a>
         <a href="/mcp-top-10/">MCP Top 10</a>
         <a href="/research/disclosures">Disclosures</a>
@@ -166,197 +167,11 @@
       m.addEventListener('click',function(e){if(e.target.tagName==='A')close();});
     })();
     </script>
-
-    <header class="hero">
-        <div class="eyebrow">Securva Vendor Sweep</div>
-        <h1>Verify every vendor on your payables list <span>before your next payment run.</span></h1>
-        <p class="lead">We check each vendor's TIN against the National Revenue Service register and send you a signed compliance report. Takes under a minute. Export-ready for your auditor.</p>
-        <div class="cta-row">
-            <a href="#pricing" class="btn-primary">Start a sweep from ₦99,000</a>
-            <a href="mailto:hello@securva.net?subject=Vendor%20Sweep%20sample%20report" class="btn-ghost">Request a sample report</a>
-        </div>
-    </header>
-
-    <div class="stats">
-        <div class="stat"><div class="stat-n">NRS</div><div class="stat-l">register checked</div></div>
-        <div class="stat"><div class="stat-n">25+</div><div class="stat-l">vendors per sweep</div></div>
-        <div class="stat"><div class="stat-n">30s</div><div class="stat-l">typical run time</div></div>
-        <div class="stat"><div class="stat-n">0</div><div class="stat-l">TINs stored</div></div>
-    </div>
-
-    <section class="what">
-        <h2>What you get back</h2>
-        <p class="sub">A clean, signed report your finance team and your auditor can both read.</p>
-        <div class="what-list">
-            <div class="what-row">
-                <div class="what-num">01</div>
-                <div class="what-body">
-                    <h3>Per-vendor verification status</h3>
-                    <p>Every vendor on your list gets one of three verdicts: green (active on NRS register), red (not registered), or amber (needs more data to verify). Colour-coded table, one page, scan-and-act format.</p>
-                </div>
-            </div>
-            <div class="what-row">
-                <div class="what-num">02</div>
-                <div class="what-body">
-                    <h3>Exposure math</h3>
-                    <p>Section 45 of the Nigerian Tax Administration Act 2026 attaches a ₦5,000,000 penalty per unregistered vendor engaged. We add it up for you so you know exactly what a missed check is worth.</p>
-                </div>
-            </div>
-            <div class="what-row">
-                <div class="what-num">03</div>
-                <div class="what-body">
-                    <h3>Remediation guidance</h3>
-                    <p>For every red vendor we tell you exactly what to do next: request a TIN, substitute the vendor, or halt payment until verified. Amber vendors get a clear re-run path.</p>
-                </div>
-            </div>
-            <div class="what-row">
-                <div class="what-num">04</div>
-                <div class="what-body">
-                    <h3>Timestamped audit trail</h3>
-                    <p>Every record carries a <code>checked_at</code> timestamp. Keep the report on file: it's your evidence of a good-faith compliance check at a specific point in time.</p>
-                </div>
-            </div>
-            <div class="what-row">
-                <div class="what-num">05</div>
-                <div class="what-body">
-                    <h3>Name-mismatch flags</h3>
-                    <p>When the name on your books differs from the name on the NRS register (common when vendors use trading names), we flag it. Fixes invoice-compliance issues before your next audit.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="how">
-        <h2>How it works</h2>
-        <p class="sub">Three steps. No account. No subscription unless you want one.</p>
-        <div class="how-grid">
-            <div class="how-step">
-                <div class="n">1</div>
-                <div class="body">
-                    <h3>Send us your vendor list</h3>
-                    <p>Email a CSV of your vendors with any of: business name, RC number, TIN, phone. We accept up to 200 vendors per standalone sweep. Columns optional except business name.</p>
-                </div>
-            </div>
-            <div class="how-step">
-                <div class="n">2</div>
-                <div class="body">
-                    <h3>We verify each against the NRS register</h3>
-                    <p>Every vendor is checked against the National Revenue Service public TIN verification endpoint. Green / amber / red verdict with evidence. Never shared with third parties.</p>
-                </div>
-            </div>
-            <div class="how-step">
-                <div class="n">3</div>
-                <div class="body">
-                    <h3>You get a PDF you can file</h3>
-                    <p>Compliance report, export-ready, timestamped, signed. Share with your auditor or keep on file. Also available as the Section 10 block of a full <a href="/snapshot" style="color:var(--accent)">Snapshot Pro</a> audit.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="pricing" id="pricing">
-        <h2>Pricing</h2>
-        <p class="sub">Start once, upgrade when you need ongoing coverage.</p>
-        <div class="tier-grid">
-            <div class="tier">
-                <div class="tier-name">Add-on</div>
-                <div class="tier-price">$49</div>
-                <div class="tier-sub">bundled with Snapshot Pro</div>
-                <p class="tier-desc">Ships as Section 10 of your Snapshot Pro PDF. Covers up to 25 vendors. Best value if you're already buying a full audit.</p>
-                <ul class="tier-feats">
-                    <li>Up to 25 vendors</li>
-                    <li>Inside your Snapshot Pro</li>
-                    <li>One-time sweep</li>
-                </ul>
-                <a href="/snapshot?tier=pro" class="tier-buy ghost">Buy Snapshot Pro</a>
-            </div>
-            <div class="tier feat">
-                <div class="pop">POPULAR</div>
-                <div class="tier-name">Standalone</div>
-                <div class="tier-price">₦99,000</div>
-                <div class="tier-sub">one-time sweep</div>
-                <p class="tier-desc">Stand-alone compliance sweep. Covers up to 200 vendors. Best for businesses that don't need a full Snapshot and just want the vendor report.</p>
-                <ul class="tier-feats">
-                    <li>Up to 200 vendors</li>
-                    <li>Full PDF + CSV export</li>
-                    <li>One-time run</li>
-                    <li>Delivered in 24 hours</li>
-                </ul>
-                <a href="mailto:hello@securva.net?subject=Vendor%20Sweep%20-%20Standalone%20(%E2%82%A699,000)" class="tier-buy">Request a sweep</a>
-            </div>
-            <div class="tier">
-                <div class="tier-name">Enterprise</div>
-                <div class="tier-price">₦499,000</div>
-                <div class="tier-sub">per year, quarterly re-sweeps</div>
-                <p class="tier-desc">Quarterly re-verification, unlimited vendor list, API access for your finance system, Slack alerts on status changes. For teams running >100 vendors or >1 payment run per month.</p>
-                <ul class="tier-feats">
-                    <li>Unlimited vendors</li>
-                    <li>Quarterly auto-sweep</li>
-                    <li>API + Slack alerts</li>
-                    <li>Priority support</li>
-                </ul>
-                <a href="mailto:hello@securva.net?subject=Vendor%20Sweep%20-%20Enterprise%20(%E2%82%A6499,000/yr)" class="tier-buy ghost">Talk to us</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="why">
-        <h2>Why this matters now</h2>
-        <div class="why-grid">
-            <div class="why-card">
-                <h3>The law just tightened</h3>
-                <p>NTAA 2026 Section 45 attaches a ₦5,000,000 penalty per vendor engaged without a valid NRS-issued TIN. Most Nigerian SMEs haven't adjusted their vendor onboarding yet.</p>
-            </div>
-            <div class="why-card">
-                <h3>Your accountant already checks this</h3>
-                <p>But they do it manually, and only for the vendors they're asked about. One missed row is ₦5M. We check the whole list in 30 seconds, every time.</p>
-            </div>
-            <div class="why-card">
-                <h3>NRS records change</h3>
-                <p>A vendor you verified last year may be delisted today. The only compliance that survives an audit is a recent, timestamped check. Quarterly re-sweeps keep you current.</p>
-            </div>
-            <div class="why-card">
-                <h3>We never store the TINs</h3>
-                <p>Our cache stores verdicts only. Your raw TIN values are processed in memory, verified against the NRS register, and dropped. A compromised cache leaks no sensitive identifiers.</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="faq">
-        <h2>Questions</h2>
-        <div class="faq-list">
-            <details class="faq-item">
-                <summary>What is NTAA 2026 Section 45 and why does it matter?</summary>
-                <div class="a">The Nigerian Tax Administration Act 2026, Section 45, imposes a ₦5,000,000 penalty on any business that engages a vendor without a valid National Revenue Service TIN. It's in force. Most SMEs are unaware their vendor list is now a compliance surface. Our sweep tells you where you stand in about a minute.</div>
-            </details>
-            <details class="faq-item">
-                <summary>We verified our vendors last year, do we need to do it again?</summary>
-                <div class="a">Yes. NRS records change - vendors get delisted, trading names change, dormant accounts lose active status. The only compliance position that survives a NRS audit is a recent, timestamped check. We recommend quarterly for any recurring vendor relationship.</div>
-            </details>
-            <details class="faq-item">
-                <summary>What about vendors we only have a name for, no TIN or RC number?</summary>
-                <div class="a">Those come back as amber ("insufficient data to verify") with a remediation hint to request an RC or TIN before your next payment. Name-only records cannot be verified against the NRS register - that's not a limitation of our tool, it's how the register works.</div>
-            </details>
-            <details class="faq-item">
-                <summary>What data do you actually store?</summary>
-                <div class="a">Verdicts only. Our cache stores the pass/fail/error status of each verification, a SHA-256 key, and a remediation hint. We never persist raw TINs, phone numbers, or email addresses. Your input CSV is deleted inside the sweep run. Full privacy model is in our engineering README, available on request.</div>
-            </details>
-            <details class="faq-item">
-                <summary>How fast is delivery?</summary>
-                <div class="a">Standalone sweeps (≤200 vendors) ship within 24 hours of receiving your list, typically same-business-day. Enterprise quarterly sweeps run automatically on your schedule. Add-on sweeps (as Section 10 of Snapshot Pro) come with the parent audit in the usual 24-hour SLA.</div>
-            </details>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <p>Securva is a Nigerian-first security and compliance lab. We build lightweight products that help small businesses stay compliant without a consultant retainer.</p>
-        <p>Questions or a custom scope? <a href="mailto:hello@securva.net">hello@securva.net</a> &middot; WhatsApp <a href="https://wa.me/2349044526924">+234 904 452 6924</a></p>
-        <div class="links">
-            <a href="/">Home</a>
-            <a href="/snapshot">Snapshot</a>
-            <a href="/vendor-check">Vendor Sweep</a>
-            <a href="/research">Research</a>
-        </div>
-    </footer>
+    <main style="max-width:680px;margin:0 auto;padding:90px 24px 80px;text-align:center">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:#7B68EE;margin-bottom:14px">Vendor Sweep</div>
+      <h1 style="font-size:2.2rem;line-height:1.15;margin:0 0 16px">Vendor Sweep is paused</h1>
+      <p style="color:#8a86a0;font-size:1.05rem;line-height:1.7;margin:0 0 28px">We are updating this service so it matches the current tax rules exactly. It will be back once that work is done. If you were waiting on a sweep, email <a href="mailto:hello@securva.net" style="color:#7B68EE">hello@securva.net</a> and we will reply personally.</p>
+      <a href="/" style="display:inline-block;background:#7B68EE;color:#fff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:10px">Back to Securva</a>
+    </main>
 </body>
 </html>

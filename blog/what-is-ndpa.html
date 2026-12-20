@@ -54,6 +54,7 @@
     .snav__menu a:hover{color:var(--text,#F0EDF7);text-decoration:none}
     .snav__cta{background:var(--accent,#7B68EE);color:#fff;padding:9px 15px;border-radius:9px;font-weight:700;font-size:0.78rem;white-space:nowrap}
     .snav__cta:hover{opacity:.9;color:#fff}
+    .snav__menu a.snav__cta{color:#fff}
     .snav__burger{display:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:42px;height:42px;background:transparent;border:1px solid var(--border,#1a1a30);border-radius:9px;cursor:pointer;padding:0;flex-shrink:0}
     .snav__burger span{display:block;width:20px;height:2px;background:var(--text,#F0EDF7);border-radius:2px;transition:transform .25s,opacity .25s}
     .snav__burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -76,7 +77,6 @@
       <div class="snav__menu" id="snav-menu">
         <a href="/#scanner">Scan</a>
         <a href="/snapshot">Snapshot</a>
-        <a href="/vendor-check">Vendors</a>
         <a href="/research/">Research</a>
         <a href="/mcp-top-10/">MCP Top 10</a>
         <a href="/research/disclosures">Disclosures</a>
@@ -116,17 +116,17 @@
 
         <p>At minimum, your website must have these three things:</p>
 
-        <h2>1. Cookie consent (NDPA Section 25)</h2>
+        <h2>1. Cookie consent (NDPC GAID 2025, Article 19)</h2>
 
         <p>If your website uses cookies (and it almost certainly does if you use Google Analytics, Facebook Pixel, or any tracking tool), you must tell visitors and get their consent before setting non-essential cookies.</p>
 
-        <p>This means a banner or popup that says something like: "This website uses cookies to improve your experience. By continuing, you agree to our cookie policy."</p>
+        <p>This means a banner or popup that says something like: "This website uses cookies for analytics. [Accept] [Reject]" (a real choice: GAID 2025 does not accept 'by continuing, you agree')</p>
 
         <div class="highlight">
             <p><strong>The rule:</strong> You cannot track visitors without telling them first. No sneaky analytics. No hidden pixels. Tell them, let them choose.</p>
         </div>
 
-        <h2>2. Privacy policy page (NDPA Sections 26-27)</h2>
+        <h2>2. Privacy policy page (NDPA Section 27)</h2>
 
         <p>You must have a privacy policy that explains:</p>
 
@@ -160,7 +160,7 @@
 
         <ul>
             <li>Issue compliance orders (fix it or else)</li>
-            <li>Fine you up to 2% of your annual revenue or N10 million, whichever is higher</li>
+            <li>Fine you: for data controllers of major importance, up to the greater of N10 million or 2% of annual gross revenue; for others, the greater of N2 million or 2%</li>
             <li>Order you to stop processing data (meaning your website goes dark)</li>
         </ul>
 

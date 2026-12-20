@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Securva | Free Website Security Scanner</title>
-    <meta name="description" content="Scan any website for security headers and NDPA compliance. Free, instant results. No signup required.">
-    <meta property="og:title" content="Securva | Free Website Security Scanner">
-    <meta property="og:description" content="Scan any website for security headers and NDPA compliance. Instant A-F grade.">
+    <title>Securva | AI &amp; Software Security Research</title>
+    <meta name="description" content="Securva finds and discloses security flaws in the AI tools and software businesses run on: 8 published CVEs, 4 rated High, including Amazon Q Developer. Free website security scan.">
+    <meta property="og:title" content="Securva | AI &amp; Software Security Research">
+    <meta property="og:description" content="8 published CVEs, 4 rated High, including Amazon Q Developer. We secure the AI your business runs on.">
     <meta property="og:type" content="website">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23030308'/><path d='M50 15L20 30V50C20 68 32 82 50 90C68 82 80 68 80 50V30L50 15Z' stroke='%237B68EE' stroke-width='3' fill='none'/><circle cx='50' cy='48' r='8' fill='%237B68EE' opacity='0.6'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -60,6 +60,8 @@
         .check-name{font-size:0.85rem;font-weight:600}
         .check-sev{font-family:var(--mono);font-size:0.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
         .check-pass{color:var(--green);font-weight:700;font-size:0.85rem}
+        .check-note{font-size:0.78rem;color:var(--muted);margin-top:4px;line-height:1.45;max-width:440px}
+        .scan-scope{font-size:0.75rem;color:var(--muted);margin-top:12px;line-height:1.5}
         .check-fail{color:var(--red);font-weight:700;font-size:0.85rem}
 
         .section-label{font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:var(--muted);margin-bottom:12px}
@@ -73,6 +75,30 @@
         .cta-primary{background:var(--accent)}
         .cta-whatsapp{background:#25D366}
 
+
+        /* AI-first lead (20 Dec 2026) */
+        .lead-hero{text-align:center;padding:84px 24px 26px;max-width:900px;margin:0 auto}
+        .lead-eyebrow{display:inline-block;font-family:var(--mono);font-size:0.68rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);background:var(--accent-dim);border:1px solid rgba(123,104,238,0.3);padding:6px 12px;border-radius:20px;margin-bottom:22px}
+        .lead-hero h1{font-size:clamp(2.2rem,6vw,3.7rem);font-weight:900;letter-spacing:-0.035em;line-height:1.06;margin-bottom:18px}
+        .lead-hero h1 span{color:var(--accent)}
+        .lead-hero p{color:var(--muted);font-size:1.08rem;line-height:1.65;max-width:640px;margin:0 auto 28px}
+        .lead-hero p b{color:var(--text)}
+        .lead-ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+        .lead-ctas a{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:11px;font-weight:700;font-size:0.95rem;text-decoration:none;transition:transform .2s,opacity .2s}
+        .lead-ctas a:hover{transform:translateY(-1px);opacity:.92}
+        .lead-ctas .p{background:var(--accent);color:#fff}
+        .lead-ctas .g{border:1px solid var(--border);color:var(--text)}
+        .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:760px;margin:0 auto 18px;padding:0 24px}
+        .proof div{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 14px;text-align:center}
+        .proof b{display:block;font-size:1.9rem;font-weight:900;color:var(--accent);line-height:1}
+        .proof span{display:block;font-size:0.78rem;color:var(--muted);margin-top:6px}
+        .credited{max-width:760px;margin:0 auto 70px;padding:0 24px;text-align:center;font-size:0.82rem;color:var(--muted);line-height:1.8}
+        .credited strong{color:var(--text);font-weight:600}
+        .scan-head{text-align:center;padding:10px 24px 26px;border-top:1px solid var(--border);max-width:800px;margin:0 auto}
+        .scan-head h2{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:900;letter-spacing:-0.03em;margin:46px 0 10px}
+        .scan-head h2 span{color:var(--accent)}
+        .scan-head p{color:var(--muted);font-size:1rem;line-height:1.6;max-width:520px;margin:0 auto}
+        @media(max-width:560px){.proof{grid-template-columns:1fr 1fr 1fr;gap:8px}.proof b{font-size:1.45rem}.proof span{font-size:0.7rem}}
         /* Vendor Sweep promo - compact secondary */
         .vendor-promo{max-width:820px;margin:0 auto 60px;padding:0 24px}
         .vendor-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
@@ -150,6 +176,7 @@
     .snav__menu a:hover{color:var(--text,#F0EDF7);text-decoration:none}
     .snav__cta{background:var(--accent,#7B68EE);color:#fff;padding:9px 15px;border-radius:9px;font-weight:700;font-size:0.78rem;white-space:nowrap}
     .snav__cta:hover{opacity:.9;color:#fff}
+    .snav__menu a.snav__cta{color:#fff}
     .snav__burger{display:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:42px;height:42px;background:transparent;border:1px solid var(--border,#1a1a30);border-radius:9px;cursor:pointer;padding:0;flex-shrink:0}
     .snav__burger span{display:block;width:20px;height:2px;background:var(--text,#F0EDF7);border-radius:2px;transition:transform .25s,opacity .25s}
     .snav__burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -172,7 +199,6 @@
       <div class="snav__menu" id="snav-menu">
         <a href="/#scanner">Scan</a>
         <a href="/snapshot">Snapshot</a>
-        <a href="/vendor-check">Vendors</a>
         <a href="/research/">Research</a>
         <a href="/mcp-top-10/">MCP Top 10</a>
         <a href="/research/disclosures">Disclosures</a>
@@ -194,10 +220,40 @@
     })();
     </script>
 
-    <header class="hero">
-        <h1>Is your website <span>secure?</span></h1>
-        <p>Paste any URL. Get an instant security grade with specific recommendations. Free. No signup.</p>
-        <p style="font-size:0.75rem; color:var(--muted); margin-top:-20px; margin-bottom:30px;">Powered by <a href="https://github.com/babakizo420/headerguard" style="color:var(--accent);">HeaderGuard</a>. Code public on GitHub.</p>
+    <section class="lead-hero">
+        <div class="lead-eyebrow">AI &amp; software security research</div>
+        <h1>We find the security holes in the <span>AI tools</span> your business runs on.</h1>
+        <p>Securva finds, proves and responsibly discloses vulnerabilities in widely used software, from AI coding assistants to the libraries behind them. <b>8 published CVEs, 4 rated High</b>, including a flaw in Amazon Q Developer, AWS's AI coding assistant. Led by Kingsley Olukanni, ISC2 Certified in Cybersecurity.</p>
+        <div class="lead-ctas">
+            <a href="/book" class="p">Get a free security review &rarr;</a>
+            <a href="/research/disclosures" class="g">See the disclosures</a>
+        </div>
+    </section>
+    <div class="proof">
+        <div><b>8</b><span>published CVEs</span></div>
+        <div><b>4</b><span>rated High</span></div>
+        <div><b>10</b><span>MCP risks we audit against</span></div>
+    </div>
+    <p class="credited">Credited by the maintainers of <strong>Amazon Q Developer</strong> (AWS) &middot; <strong>Canonical LXD</strong> &middot; <strong>Incus</strong> &middot; <strong>File Browser</strong> &middot; <strong>Gitea</strong> &middot; <strong>OpenBao</strong> &middot; <strong>PyJWT</strong> &middot; <strong>form-data</strong></p>
+
+    <section class="vendor-promo">
+        <div class="vendor-card">
+            <div class="vendor-card-body">
+                <div class="vendor-tag">AI &amp; MCP security</div>
+                <h3>Wiring an AI agent into your <span>tools and data</span>? See what breaks.</h3>
+                <p>MCP servers and AI gateways hold your API keys and route to your internal tools - one weak default is org-wide blast radius. Our MCP Security Top 10 is the practical, business-impact-ranked checklist we audit against.</p>
+            </div>
+            <a href="/mcp-top-10/" class="vendor-cta">
+                Read the MCP Top 10
+                <span>&rarr;</span>
+            </a>
+        </div>
+    </section>
+
+    <header class="scan-head">
+        <h2>Is your website <span>secure?</span></h2>
+        <p>Paste any URL. We check the homepage's 6 security headers, its HTTPS certificate and 3 data-protection basics, and explain each result. Free. No signup. Not a full audit.</p>
+        <p style="font-size:0.75rem; color:var(--muted); margin-top:10px;">Powered by <a href="https://github.com/babakizo420/headerguard" style="color:var(--accent);">HeaderGuard</a>. Code public on GitHub.</p>
     </header>
 
     <div class="scanner" id="scanner">
@@ -211,7 +267,8 @@
         <div class="grade-card">
             <div class="grade-letter" id="grade-letter">A</div>
             <div class="grade-url" id="grade-url">https://example.com</div>
-            <div class="grade-score" id="grade-score">90/100 points</div>
+            <div class="grade-score" id="grade-score">9/10 points</div>
+            <div class="scan-scope" id="scan-scope">Homepage only: 6 security headers, the HTTPS certificate and 3 data-protection signals. Not a full audit.</div>
         </div>
 
         <div class="section-label">Security Headers</div>
@@ -258,34 +315,6 @@
         </div>
     </section>
 
-    <section class="vendor-promo">
-        <div class="vendor-card">
-            <div class="vendor-card-body">
-                <div class="vendor-tag">New &middot; NTAA 2026 &sect;45</div>
-                <h3>Pay vendors in Nigeria? Check every <span>TIN</span> before your next run.</h3>
-                <p>NTAA 2026 &sect;45 imposes a &#8358;5M penalty per vendor engaged without a valid NRS-registered TIN. Our Vendor Sweep verifies your whole list in under a minute.</p>
-            </div>
-            <a href="/vendor-check" class="vendor-cta">
-                Run a Vendor Sweep
-                <span>&rarr;</span>
-            </a>
-        </div>
-    </section>
-
-    <section class="vendor-promo">
-        <div class="vendor-card">
-            <div class="vendor-card-body">
-                <div class="vendor-tag">New &middot; AI &amp; MCP security</div>
-                <h3>Wiring an AI agent into your <span>tools and data</span>? See what breaks.</h3>
-                <p>MCP servers and AI gateways hold your API keys and route to your internal tools - one weak default is org-wide blast radius. Our MCP Security Top 10 is the practical, business-impact-ranked checklist we audit against.</p>
-            </div>
-            <a href="/mcp-top-10/" class="vendor-cta">
-                Read the MCP Top 10
-                <span>&rarr;</span>
-            </a>
-        </div>
-    </section>
-
     <div class="container">
         <section class="blog-section" id="blog">
             <h2>Learn</h2>
@@ -293,7 +322,7 @@
                 <a href="blog/we-found-68-exposed-credentials-in-5-minutes-2026.html" class="blog-card">
                     <div class="blog-tag">Research</div>
                     <h3>We built a secret scanner. In 5 minutes, we found 68 exposed auth credentials.</h3>
-                    <p>One automated pass across 7 auth providers (Supabase, Firebase, Auth0, Cognito, Okta, Keycloak, Azure B2C) found 68 real credentials and 3 Supabase service_role keys that unlock entire databases.</p>
+                    <p>One automated pass across 7 auth providers (Supabase, Firebase, Auth0, Cognito, Okta, Keycloak, Azure B2C) found 68 exposed auth configurations, including 3 Supabase service_role keys that unlock entire databases.</p>
                 </a>
                 <a href="blog/nigerian-enterprise-security-2026.html" class="blog-card">
                     <div class="blog-tag">Research</div>
@@ -320,12 +349,13 @@
     </div>
 
     <footer class="footer">
-        <p>Scanner powered by <a href="https://github.com/babakizo420/headerguard" target="_blank" rel="noopener">HeaderGuard</a>, code public on GitHub. A <a href="https://blessedops.com" target="_blank" rel="noopener">BlessedOps Group</a> project. &middot; <a href="/privacy">Privacy</a></p>
+        <p>Securva is the security practice of <a href="https://blessedops.com" target="_blank" rel="noopener">BlessedOps Group</a>, led by Kingsley Olukanni. <a href="https://pejji.com" target="_blank" rel="noopener">Pejji</a> is our sister web agency. &middot; <a href="/research/disclosures">Disclosures</a> &middot; <a href="/privacy">Privacy</a></p>
     </footer>
 
 <script>
 // Securva HeaderGuard API (DO box behind Cloudflare proxy)
 const API_URL = 'https://api.securva.net';
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 async function runScan() {
     const input = document.getElementById('url-input');
@@ -355,7 +385,8 @@ async function runScan() {
         gradeLetter.textContent = data.grade;
         gradeLetter.className = 'grade-letter ' + data.grade.toLowerCase();
         document.getElementById('grade-url').textContent = 'https://' + data.domain;
-        document.getElementById('grade-score').textContent = `${data.score}/10 points`;
+        document.getElementById('grade-score').textContent = `${data.score}/${data.max_score || 10} points`;
+        const sc = document.getElementById('scan-scope'); if (sc) sc.textContent = data.scope || 'Homepage only: 6 security headers, the HTTPS certificate and 3 data-protection signals. Not a full audit.';
 
         // Header severity mapping
         const severityMap = {
@@ -369,7 +400,7 @@ async function runScan() {
 
         document.getElementById('header-checks').innerHTML = data.headers.map(h => `
             <div class="check-item">
-                <div><div class="check-name">${h.name}</div><div class="check-sev">${severityMap[h.name] || 'LOW'}</div></div>
+                <div><div class="check-name">${esc(h.name)}</div><div class="check-sev">${severityMap[h.name] || 'LOW'}</div>${h.note ? `<div class="check-note">${esc(h.note)}</div>` : ''}</div>
                 <span class="${h.status === 'pass' ? 'check-pass' : 'check-fail'}">${h.status === 'pass' ? 'PASS' : 'FAIL'}</span>
             </div>
         `).join('');
@@ -377,16 +408,17 @@ async function runScan() {
         // SSL check row
         const sslHtml = data.ssl ? `
             <div class="check-item">
-                <div><div class="check-name">SSL Certificate</div><div class="check-sev">HIGH</div></div>
+                <div><div class="check-name">HTTPS certificate</div><div class="check-sev">HIGH</div>${data.ssl.note ? `<div class="check-note">${esc(data.ssl.note)}</div>` : ''}</div>
                 <span class="${data.ssl.valid ? 'check-pass' : 'check-fail'}">${data.ssl.valid ? 'PASS' : 'FAIL'}</span>
             </div>
         ` : '';
 
-        document.getElementById('ndpa-checks').innerHTML = sslHtml + `
-            <div class="check-item"><div><div class="check-name">Cookie Consent</div><div class="check-sev">NDPA S.25</div></div><span class="${data.ndpa.cookie_consent ? 'check-pass' : 'check-fail'}">${data.ndpa.cookie_consent ? 'PASS' : 'FAIL'}</span></div>
-            <div class="check-item"><div><div class="check-name">Privacy Policy</div><div class="check-sev">NDPA S.26-27</div></div><span class="${data.ndpa.privacy_policy ? 'check-pass' : 'check-fail'}">${data.ndpa.privacy_policy ? 'PASS' : 'FAIL'}</span></div>
-            <div class="check-item"><div><div class="check-name">NDPA/NDPR Reference</div><div class="check-sev">NDPA</div></div><span class="${data.ndpa.ndpa_reference ? 'check-pass' : 'check-fail'}">${data.ndpa.ndpa_reference ? 'PASS' : 'FAIL'}</span></div>
-        `;
+        const notes = (data.ndpa && data.ndpa.notes) || {};
+        const row = (key, name, ref) => `<div class="check-item"><div><div class="check-name">${name}</div><div class="check-sev">${ref}</div>${notes[key] ? `<div class="check-note">${esc(notes[key])}</div>` : ''}</div><span class="${data.ndpa[key] ? 'check-pass' : 'check-fail'}">${data.ndpa[key] ? 'PASS' : 'FAIL'}</span></div>`;
+        document.getElementById('ndpa-checks').innerHTML = sslHtml
+            + row('cookie_consent', 'Cookie consent', 'NDPC GAID 2025 ART.19')
+            + row('privacy_policy', 'Privacy policy', 'NDPA S.27')
+            + row('ndpa_reference', 'Privacy policy names the NDPA', 'NDPA');
 
         document.getElementById('cta-box').style.display = data.score < 8 ? 'block' : 'none';
         document.getElementById('results').classList.add('show');

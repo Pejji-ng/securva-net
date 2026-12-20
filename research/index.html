@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Securva Research - The State of Nigerian Enterprise Infrastructure Security</title>
-    <meta name="description" content="Ongoing infrastructure-mapping research across 494 Nigerian organizations, 9,052 hosts, 11 sectors. Public aggregate data, methodology, and sector rollups. Updated monthly.">
+    <meta name="description" content="Ongoing infrastructure-mapping research across 494 organizations, 9,052 hosts, 11 sectors. Public aggregate data, methodology, and sector rollups. Updated monthly.">
     <meta property="og:title" content="Securva Research - The State of Nigerian Enterprise Infrastructure Security">
-    <meta property="og:description" content="494 Nigerian organizations. 9,052 live hosts mapped. Sector-by-sector HSTS coverage, legacy stack flags, and infrastructure patterns. The dataset nobody else has.">
+    <meta property="og:description" content="494 organizations. 9,052 live hosts mapped. Sector-by-sector HSTS coverage, legacy stack flags, and infrastructure patterns. The dataset nobody else has.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Securva Research">
     <meta property="og:image" content="https://securva.net/images/og-research.png">
@@ -168,6 +168,7 @@
     .snav__menu a:hover{color:var(--text,#F0EDF7);text-decoration:none}
     .snav__cta{background:var(--accent,#7B68EE);color:#fff;padding:9px 15px;border-radius:9px;font-weight:700;font-size:0.78rem;white-space:nowrap}
     .snav__cta:hover{opacity:.9;color:#fff}
+    .snav__menu a.snav__cta{color:#fff}
     .snav__burger{display:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:42px;height:42px;background:transparent;border:1px solid var(--border,#1a1a30);border-radius:9px;cursor:pointer;padding:0;flex-shrink:0}
     .snav__burger span{display:block;width:20px;height:2px;background:var(--text,#F0EDF7);border-radius:2px;transition:transform .25s,opacity .25s}
     .snav__burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -190,7 +191,6 @@
       <div class="snav__menu" id="snav-menu">
         <a href="/#scanner">Scan</a>
         <a href="/snapshot">Snapshot</a>
-        <a href="/vendor-check">Vendors</a>
         <a href="/research/">Research</a>
         <a href="/mcp-top-10/">MCP Top 10</a>
         <a href="/research/disclosures">Disclosures</a>
@@ -241,7 +241,7 @@
 
         <p>Most "Nigerian cybersecurity" coverage is either breach-chasing (what just happened to Sterling, Flutterwave, Patricia) or vendor-marketing (why you need our MSSP). Neither answers the foundational question: <strong>across the sectors that matter, what does Nigerian enterprise infrastructure actually look like?</strong></p>
 
-        <p>We built the dataset to answer it. DNS enumeration, live-host probing, HSTS coverage analysis, legacy-stack flagging, ASN mapping - applied consistently to 494 Nigerian organizations across eleven sectors - banking, fintech, healthcare, telecom, government, e-commerce, ISPs, insurance, edtech, agritech, and logistics. What follows is the aggregate. No exploitation. No speculation. Just what a non-privileged observer can see.</p>
+        <p>We built the dataset to answer it. DNS enumeration, live-host probing, HSTS coverage analysis, legacy-stack flagging, ASN mapping - applied consistently to 494 organizations across eleven sectors - banking, fintech, healthcare, telecom, government, e-commerce, ISPs, insurance, edtech, agritech, and logistics. What follows is the aggregate. No exploitation. No speculation. Just what a non-privileged observer can see.</p>
 
         <h2>Sector rollup</h2>
 
@@ -378,7 +378,7 @@
 
         <h2>How coverage is trending</h2>
 
-        <p>This is a view of the dataset over time. We re-probe the same estates each month. Note: the October point reflects an expanded and de-duplicated organization set - we added sectors and removed duplicate entries this quarter - so this month's sector movements partly reflect that broader, cleaner cohort, not only live configuration changes. Per-sector HSTS coverage, April to October 2026:</p>
+        <p>This is a view of the dataset over time. We re-probe the same estates each month. Note: the October point reflects an expanded and de-duplicated organization set - we added sectors and removed duplicate entries this quarter - so this month's sector movements partly reflect that broader, cleaner cohort, not only live configuration changes. Per-sector HSTS coverage, April to November 2026:</p>
 
         <div class="trend-wrap">
             <svg class="trend-svg" viewBox="0 0 760 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Per-sector HSTS coverage trend, April to November 2026" xmlns="http://www.w3.org/2000/svg">
@@ -497,12 +497,12 @@
         <div class="methodology-note">
             <p><strong>What we do:</strong> DNS enumeration (Amass + DNSX + crt.sh), live-host probing (httpx), HSTS + security-header coverage analysis (per-host), legacy-stack fingerprinting (ASP.NET / IIS version detection from response signatures), ASN ownership mapping, sector classification.</p>
             <p><strong>What we don't do:</strong> exploitation, authenticated scanning, internal-network probing, data extraction, or any form of active intrusion. Everything on this page is observable from a non-privileged outside position - the same position a potential attacker has on day one.</p>
-            <p><strong>Cadence:</strong> portal refreshes monthly. Methodology details on request. Quarterly deep-dive PDF reports available on request.</p>
+            <p><strong>Cadence:</strong> portal refreshes monthly. Methodology details on request.</p>
         </div>
 
         <h2>What the data means for you</h2>
 
-        <h3>If you run infrastructure for one of the 96 orgs above</h3>
+        <h3>If you run infrastructure for one of the organizations above</h3>
         <p>Your organization is on the list. The aggregate is public; the per-org detail is not. If you want the full 42-checkpoint scan for your organization - HSTS coverage per host, legacy-stack list, exposed-subdomain map, NDPA 2023 compliance gaps, remediation roadmap - that's our <a href="/snapshot" style="color:var(--accent)">Securva Snapshot</a> product. Starts at $10 USD.</p>
 
         <h3>If you're a journalist, researcher, or regulator</h3>
@@ -514,21 +514,21 @@
         <div class="cta-box">
             <div class="cta-box-inner">
                 <h3>Securva Snapshot</h3>
-                <p>42-check security + NDPA 2023 audit for any Nigerian organization. PDF report delivered within 24 hours. Starts at $10 USD. Refundable if not useful.</p>
+                <p>42-check security + NDPA 2023 audit for any Nigerian organization. PDF report delivered within 24 hours. Starts at $10 USD. Refundable within 7 days of delivery.</p>
                 <a href="/snapshot" class="cta-btn">See the Snapshot &rarr;</a>
             </div>
         </div>
 
         <h2>Data growth</h2>
 
-        <p>This is a living dataset across 494 organizations and two dozen mapped sectors; the eleven shown above are the deepest-mapped. Coverage expanded sharply this quarter (from roughly 200 to nearly 500 organizations, de-duplicated). Every scan expands the public portal you're reading now.</p>
+        <p>This is a living dataset across 494 organizations in many mapped sectors; the eleven shown above are the deepest-mapped. Coverage expanded sharply this quarter (from roughly 200 to nearly 500 organizations, de-duplicated). Every scan expands the public portal you're reading now.</p>
 
         <p>If there's a specific organization or sector you think should be on the list, email <a href="mailto:hello@securva.net" style="color:var(--accent)">hello@securva.net</a>. Additions driven by user requests + our own breach-response rotation.</p>
 
     </div>
 
     <footer class="footer">
-        <p>Securva Research &middot; Built by <a href="/">Securva</a> at <a href="https://pejji.com">Pejji Agency</a> &middot; <a href="mailto:hello@securva.net">hello@securva.net</a></p>
+        <p>Securva Research &middot; Securva is the security practice of <a href="https://blessedops.com" target="_blank" rel="noopener">BlessedOps Group</a>, led by Kingsley Olukanni. <a href="https://pejji.com" target="_blank" rel="noopener">Pejji</a> is our sister web agency. &middot; <a href="mailto:hello@securva.net">hello@securva.net</a></p>
     </footer>
 
     <script>
