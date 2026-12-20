@@ -37,18 +37,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://securva.net/blog/sterling-bank-sme-lesson-2026-04</loc>
-    <lastmod>2026-04-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://securva.net/blog/how-sterling-got-breached-2026-04</loc>
-    <lastmod>2026-04-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://securva.net/blog/ntaa-2026-section-45-vendor-compliance</loc>
     <lastmod>2026-04-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -57,12 +45,6 @@
   <url>
     <loc>https://securva.net/blog/why-we-built-a-scanner-commercial-tools-cant-replace</loc>
     <lastmod>2026-04-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://securva.net/blog/nigerian-attack-surface-2026-04</loc>
-    <lastmod>2026-04-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -95,5 +77,11 @@
     <lastmod>2026-04-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://securva.net/privacy</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
