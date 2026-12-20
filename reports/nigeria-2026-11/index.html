@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nigerian enterprise web security, November 2026 | Securva</title>
+<meta name="description" content="A dated, sector-level snapshot of HTTPS hardening across 191 Nigerian organisations and 11,458 public hosts, measured 1 November 2026.">
+
+<link rel="canonical" href="https://securva.net/reports/nigeria-2026-11/">
+<meta property="og:title" content="Nigerian enterprise web security, November 2026 | Securva">
+<meta property="og:description" content="A dated, sector-level snapshot of HTTPS hardening across 191 Nigerian organisations and 11,458 public hosts, measured 1 November 2026.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://securva.net/reports/nigeria-2026-11/">
+<meta name="theme-color" content="#F4F0E6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F4F0E6'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='44' text-anchor='middle' fill='%2318160F'%3ES%3C/text%3E%3Crect x='12' y='52' width='40' height='3' fill='%23B3261E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="mark" href="/">Securv<i>a</i></a>
+  <nav class="nav" aria-label="Main"><a href="/#findings">Findings</a><a href="/how-we-work/">How we work</a><a href="/contact/">Contact</a></nav>
+</header>
+
+<main class="sec" style="border-top:0">
+  <div class="eyebrow rise">Report &middot; measured 1 November 2026</div>
+  <h1 class="rise d1" style="font-size:clamp(40px,6vw,74px);margin:16px 0 22px">Nigerian enterprise web security, <em>November 2026</em></h1>
+  <div class="prose rise d2">
+    <p class="lede">How many of a sector's public web hosts tell browsers to always use HTTPS (the HSTS header)? We measured 11,458 public hosts belonging to 191 organisations in 11 sectors. This page is a dated snapshot: it is not updated, and it names no organisation.</p>
+    <div class="scroll"><table class="data">
+      <thead><tr><th>Sector</th><th class="num">Organisations</th><th class="num">Hosts</th><th class="num">Hosts with HSTS</th></tr></thead>
+      <tbody><tr><td>Fintech</td><td class='num'>24</td><td class='num'>2,486</td><td class='num'>64.1%</td></tr><tr><td>E-commerce</td><td class='num'>16</td><td class='num'>937</td><td class='num'>61.8%</td></tr><tr><td>Banking</td><td class='num'>20</td><td class='num'>2,275</td><td class='num'>47.4%</td></tr><tr><td>Government</td><td class='num'>5</td><td class='num'>505</td><td class='num'>38.4%</td></tr><tr><td>Logistics</td><td class='num'>15</td><td class='num'>533</td><td class='num'>35.6%</td></tr><tr><td>Insurance</td><td class='num'>26</td><td class='num'>731</td><td class='num'>31.2%</td></tr><tr><td>Healthcare</td><td class='num'>17</td><td class='num'>993</td><td class='num'>30.3%</td></tr><tr><td>Telecom</td><td class='num'>17</td><td class='num'>1,266</td><td class='num'>28.9%</td></tr><tr><td>Edtech</td><td class='num'>18</td><td class='num'>641</td><td class='num'>28.3%</td></tr><tr><td>Agritech</td><td class='num'>15</td><td class='num'>501</td><td class='num'>25.5%</td></tr><tr><td>ISP</td><td class='num'>18</td><td class='num'>590</td><td class='num'>15.6%</td></tr></tbody>
+    </table></div>
+    <h2>What stood out</h2>
+    <p>Fintech led at 64.1%, with e-commerce close behind. Healthcare (30.3%) and government (38.4%), the sectors holding some of the most sensitive records, sat in the lower half, though both improved between April and November 2026. Internet service providers were furthest behind at 15.6%.</p>
+    <p>One header is a narrow measure. Missing HSTS does not mean an organisation has been breached, and having it does not mean an organisation is secure. It is a simple, public signal of basic hardening.</p>
+    <h2>How it was measured</h2>
+    <p>From the outside only, the way any visitor sees a site: public DNS records and certificate logs to list hosts, then an ordinary web request to each host to read its response headers. No logins, no exploitation, no internal networks, no data taken.</p>
+    <p>Questions about the method: <a href="mailto:hello@securva.net">hello@securva.net</a>.</p>
+  </div>
+</main>
+<footer class="foot">
+  <div>Securva is the security practice of <a href="https://blessedops.com" rel="noopener">BlessedOps Group</a>, led by <a href="https://babakizo.com" rel="noopener">Kingsley Olukanni</a>. <a href="https://pejji.com" rel="noopener">Pejji</a> is our sister web agency.</div>
+  <div><a href="mailto:hello@securva.net">hello@securva.net</a> &middot; <a href="/privacy">Privacy</a></div>
+</footer>
+</div>
+</body>
+</html>

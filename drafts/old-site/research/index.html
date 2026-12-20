@@ -4,14 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Securva Research - The State of Nigerian Enterprise Infrastructure Security</title>
-    <meta name="description" content="Ongoing infrastructure-mapping research across 494 organizations, 9,052 hosts, 11 sectors. Public aggregate data, methodology, and sector rollups. Updated monthly.">
+    <meta name="description" content="Ongoing infrastructure-mapping research across 191 organisations, 11,458 hosts, 11 sectors. Public aggregate data, methodology, and sector rollups. Updated monthly.">
     <meta property="og:title" content="Securva Research - The State of Nigerian Enterprise Infrastructure Security">
-    <meta property="og:description" content="494 organizations. 9,052 live hosts mapped. Sector-by-sector HSTS coverage, legacy stack flags, and infrastructure patterns. The dataset nobody else has.">
+    <meta property="og:description" content="191 organisations and 11,458 hosts across 11 sectors. Sector-by-sector HSTS coverage, legacy stack flags, and infrastructure patterns.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Securva Research">
-    <meta property="og:image" content="https://securva.net/images/og-research.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
     <meta property="og:url" content="https://securva.net/research/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Securva Research - Nigerian Enterprise Infrastructure Security">
@@ -190,11 +187,10 @@
       </button>
       <div class="snav__menu" id="snav-menu">
         <a href="/#scanner">Scan</a>
-        <a href="/snapshot">Snapshot</a>
         <a href="/research/">Research</a>
         <a href="/mcp-top-10/">MCP Top 10</a>
         <a href="/research/disclosures">Disclosures</a>
-        <a href="/blog/">Blog</a>
+        <a href="/#blog">Blog</a>
         <a href="/book" class="snav__cta">Free security review</a>
       </div>
     </nav>
@@ -216,36 +212,32 @@
         <div class="hero-label">Ongoing infrastructure research</div>
         <h1>The state of Nigerian enterprise <span>infrastructure security</span></h1>
         <p class="subtitle">Measured, not assumed. We map live Nigerian infrastructure - banks, fintechs, healthcare, government, telecom, e-commerce, ISPs - and publish the aggregate data so the country has an honest picture of where the attack surface actually is.</p>
-        <div class="updated">Updated 2026-11-01 &middot; Monthly refresh &middot; Free aggregate, paid per-org via <a href="/snapshot" style="color:var(--accent);text-decoration:none">Snapshot</a></div>
+        <div class="updated">Last updated 1 Nov 2026 &middot; Refreshed periodically</div>
 
         <div class="stat-grid">
             <div class="stat-box">
-                <div class="stat-big">494</div>
-                <div class="stat-label">Organizations mapped</div>
+                <div class="stat-big">191</div>
+                <div class="stat-label">Organizations in the sector table</div>
             </div>
             <div class="stat-box">
-                <div class="stat-big">9,052</div>
-                <div class="stat-label">Hosts mapped</div>
+                <div class="stat-big">11,458</div>
+                <div class="stat-label">Hosts in those sectors</div>
             </div>
             <div class="stat-box">
                 <div class="stat-big">11</div>
                 <div class="stat-label">Sectors covered</div>
             </div>
-            <div class="stat-box">
-                <div class="stat-big">44</div>
-                <div class="stat-label">Systemic findings</div>
-            </div>
         </div>
 
         <h2>Why this matters</h2>
 
-        <p>Most "Nigerian cybersecurity" coverage is either breach-chasing (what just happened to Sterling, Flutterwave, Patricia) or vendor-marketing (why you need our MSSP). Neither answers the foundational question: <strong>across the sectors that matter, what does Nigerian enterprise infrastructure actually look like?</strong></p>
+        <p>Most "Nigerian cybersecurity" coverage is either breach-chasing (the breach of the week) or vendor-marketing (why you need our MSSP). Neither answers the foundational question: <strong>across the sectors that matter, what does Nigerian enterprise infrastructure actually look like?</strong></p>
 
-        <p>We built the dataset to answer it. DNS enumeration, live-host probing, HSTS coverage analysis, legacy-stack flagging, ASN mapping - applied consistently to 494 organizations across eleven sectors - banking, fintech, healthcare, telecom, government, e-commerce, ISPs, insurance, edtech, agritech, and logistics. What follows is the aggregate. No exploitation. No speculation. Just what a non-privileged observer can see.</p>
+        <p>We built the dataset to answer it. DNS enumeration, live-host probing, HSTS coverage analysis, legacy-stack flagging, ASN mapping - applied consistently to 191 organisations across eleven sectors - banking, fintech, healthcare, telecom, government, e-commerce, ISPs, insurance, edtech, agritech, and logistics. What follows is the aggregate. No exploitation. No speculation. Just what a non-privileged observer can see.</p>
 
         <h2>Sector rollup</h2>
 
-        <table class="sector-table">
+        <div style="overflow-x:auto;-webkit-overflow-scrolling:touch"><table class="sector-table">
             <thead>
                 <tr><th>Sector</th><th>Orgs</th><th>Hosts</th><th>Avg HSTS coverage</th></tr>
             </thead>
@@ -372,7 +364,7 @@
                     </td>
                 </tr>
             </tbody>
-        </table>
+        </table></div>
 
         <p><strong>The punchline</strong>: healthcare and government, the two sectors holding the most sensitive records, were also the two furthest behind on basic transport security. Both moved up over the series: healthcare from 18% to 30.3% (17 orgs, 993 hosts), government from 24% to 38.4%. Fintech remains the steady leader at 64.1% (CBN pressure appears to have moved the needle). Banking sits at 47.4%. E-commerce has settled around 62%. Telecom, which slid through mid-year, has recovered to 28.9%. ISPs sit near the bottom at 15.6% - the infrastructure layer lagging the sectors it carries, and the sector to watch. Four new-economy sectors round out the view: insurance (31.2%), edtech (28.3%), agritech (25.5%), and logistics (35.6%).</p>
 
@@ -456,7 +448,7 @@
         </div>
 
         <div class="orgs-table-wrap">
-        <table class="orgs-table" id="orgsTable">
+        <div style="overflow-x:auto;-webkit-overflow-scrolling:touch"><table class="orgs-table" id="orgsTable">
             <thead>
                 <tr>
                     <th class="sortable" data-sort="name" data-sort-type="text">Organization</th>
@@ -487,41 +479,33 @@
                 <tr class="ok" data-name="paystack" data-sector="fintech" data-hosts="93" data-hsts="93" data-legacy="0"><td class="org-name">Paystack</td><td><span class="sector-pill fintech">Fintech</span></td><td class="num">93</td><td class="num hsts">93%</td><td class="num">0</td></tr>
                 <tr class="no-results-row" id="noResultsRow"><td colspan="5">No organizations match your filters. <a href="#" id="clearFiltersLink" style="color:var(--accent)">Clear all filters</a></td></tr>
             </tbody>
-        </table>
+        </table></div>
         </div>
 
-        <p><strong>What this table tells you</strong>: Hygeia HMO still enforces zero HSTS across its hosts, and 54gene's 220 resolved hosts are now unreachable (the company is defunct). Two government regulators (NCC + NITDA) remain effectively unhardened at 9-15% coverage. Access Bank, the biggest Nigerian bank by host count (435 live hosts), has climbed to 74% - a marked improvement over last quarter. The fintech gap between Kuda (32%) and Flutterwave/Paystack (85-93%) still shows what regulatory + institutional maturity does to a sector.</p>
+        <p><strong>What this table tells you</strong>: At our 1 Nov 2026 scan, Hygeia HMO had 0% HSTS coverage across its hosts, and 54gene's 220 resolved hosts are now unreachable (the company is defunct). Two government regulators (NCC and NITDA) had 9-15% HSTS coverage at 9-15% coverage. Access Bank, the biggest Nigerian bank by host count (435 live hosts), has climbed to 74% - a marked improvement over last quarter. The fintech gap between Kuda (32%) and Flutterwave/Paystack (85-93%) still shows what regulatory + institutional maturity does to a sector.</p>
 
         <h2>Methodology</h2>
 
         <div class="methodology-note">
             <p><strong>What we do:</strong> DNS enumeration (Amass + DNSX + crt.sh), live-host probing (httpx), HSTS + security-header coverage analysis (per-host), legacy-stack fingerprinting (ASP.NET / IIS version detection from response signatures), ASN ownership mapping, sector classification.</p>
             <p><strong>What we don't do:</strong> exploitation, authenticated scanning, internal-network probing, data extraction, or any form of active intrusion. Everything on this page is observable from a non-privileged outside position - the same position a potential attacker has on day one.</p>
-            <p><strong>Cadence:</strong> portal refreshes monthly. Methodology details on request.</p>
+            <p><strong>Cadence:</strong> refreshed periodically; the date at the top shows the last refresh. Methodology details on request.</p>
         </div>
 
         <h2>What the data means for you</h2>
 
         <h3>If you run infrastructure for one of the organizations above</h3>
-        <p>Your organization is on the list. The aggregate is public; the per-org detail is not. If you want the full 42-checkpoint scan for your organization - HSTS coverage per host, legacy-stack list, exposed-subdomain map, NDPA 2023 compliance gaps, remediation roadmap - that's our <a href="/snapshot" style="color:var(--accent)">Securva Snapshot</a> product. Starts at $10 USD.</p>
+        <p>Your organization is on the list. The aggregate is public; the per-org detail is not. If you want to understand your own result, email <a href="mailto:hello@securva.net" style="color:var(--accent)">hello@securva.net</a>.</p>
 
         <h3>If you're a journalist, researcher, or regulator</h3>
-        <p>The data is free to cite. Email <a href="mailto:hello@securva.net" style="color:var(--accent)">hello@securva.net</a> with the specific sector / time window you need and we'll send the backing data. We're also preparing a quarterly "State of Nigerian Infrastructure Security" PDF report. Email to be on the notification list.</p>
+        <p>The data is free to cite. Email <a href="mailto:hello@securva.net" style="color:var(--accent)">hello@securva.net</a> with the specific sector / time window you need and we'll send the backing data.</p>
 
         <h3>If you're one of the orgs above and want to understand what you actually look like</h3>
-        <p>Same email. We do coordinated first-party disclosure for free on request - no public shaming, no media, no monetization of the finding. Rotation window standard 14 days.</p>
-
-        <div class="cta-box">
-            <div class="cta-box-inner">
-                <h3>Securva Snapshot</h3>
-                <p>42-check security + NDPA 2023 audit for any Nigerian organization. PDF report delivered within 24 hours. Starts at $10 USD. Refundable within 7 days of delivery.</p>
-                <a href="/snapshot" class="cta-btn">See the Snapshot &rarr;</a>
-            </div>
-        </div>
+        <p>Same email. We will walk you through what we measured, free, on request.</p>
 
         <h2>Data growth</h2>
 
-        <p>This is a living dataset across 494 organizations in many mapped sectors; the eleven shown above are the deepest-mapped. Coverage expanded sharply this quarter (from roughly 200 to nearly 500 organizations, de-duplicated). Every scan expands the public portal you're reading now.</p>
+        <p>The eleven sectors shown above are the ones we have measured most deeply. Every scan expands the public portal you're reading now.</p>
 
         <p>If there's a specific organization or sector you think should be on the list, email <a href="mailto:hello@securva.net" style="color:var(--accent)">hello@securva.net</a>. Additions driven by user requests + our own breach-response rotation.</p>
 

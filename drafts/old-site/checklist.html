@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Free Nigerian Website Security Checklist | Securva</title>
-    <meta name="description" content="Free 10-page checklist for Nigerian websites. Score yourself in 10 minutes. Based on the 6-factor pattern from 1,180 Nigerian site scans. Built by Securva.">
+    <meta name="description" content="Free checklist for Nigerian websites. Score yourself on 6 factors in 10 minutes. Built by Securva.">
     <meta property="og:title" content="The Securva Checklist - Free for Nigerian Websites">
-    <meta property="og:description" content="6-factor self-assessment based on 2026 Nigerian breach pattern. 10 minutes, no signup beyond email.">
+    <meta property="og:description" content="6-factor self-assessment for Nigerian websites. 10 minutes, no signup.">
     <meta property="og:type" content="website">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23030308'/><path d='M50 15L20 30V50C20 68 32 82 50 90C68 82 80 68 80 50V30L50 15Z' stroke='%237B68EE' stroke-width='3' fill='none'/><circle cx='50' cy='48' r='8' fill='%237B68EE' opacity='0.6'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -149,11 +149,10 @@
       </button>
       <div class="snav__menu" id="snav-menu">
         <a href="/#scanner">Scan</a>
-        <a href="/snapshot">Snapshot</a>
         <a href="/research/">Research</a>
         <a href="/mcp-top-10/">MCP Top 10</a>
         <a href="/research/disclosures">Disclosures</a>
-        <a href="/blog/">Blog</a>
+        <a href="/#blog">Blog</a>
         <a href="/book" class="snav__cta">Free security review</a>
       </div>
     </nav>
@@ -172,33 +171,14 @@
     </script>
 
     <header class="hero">
-        <div class="hero-tag">FREE - 10 PAGES - NO UPSELL</div>
+        <div class="hero-tag">FREE - NO SIGNUP</div>
         <h1>The Nigerian Website <span>Security Checklist</span></h1>
-        <p class="lead">10 minutes. 6 factors. Score yourself against the same pattern that took down Sterling Bank in 9 days. If you score 3+ YES, you are operating at Sterling-class risk.</p>
+        <p class="lead">10 minutes. 6 factors. These are the weaknesses most often seen in reported Nigerian breaches. If you score 3 or more YES, fix those first.</p>
     </header>
-
-    <section class="container">
-        <div class="form-card">
-            <h2>Get the full 10-page guide</h2>
-            <p>Drop your email, get the PDF instantly. No follow-up funnels, no "premium" upsell on the basics. Unsubscribe whenever.</p>
-            <form id="checklist-form" action="https://api.web3forms.com/submit" method="POST">
-                <input type="hidden" name="access_key" value="098e89e5-22db-4cde-92b4-c1ebd8125940">
-                <input type="hidden" name="subject" value="Securva Checklist Signup">
-                <input type="hidden" name="from_name" value="Securva Checklist Landing Page">
-                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
-                <div class="form-row">
-                    <input type="email" name="email" placeholder="you@example.com" required autocomplete="email">
-                    <button type="submit">Send me the checklist</button>
-                </div>
-                <p class="small">No spam. We use the email only to send the PDF and a 30-day check-in. See our <a href="/privacy" style="color:inherit;text-decoration:underline">privacy notice</a>.</p>
-            </form>
-            <div id="form-success" class="form-success">Check your inbox - the PDF is on the way 🎉</div>
-        </div>
-    </section>
 
     <section class="container factors">
         <h2>The <span>6 factors</span></h2>
-        <p class="intro">Score yes/no on each. The full PDF gives you the why, the fix, and the verification step for each.</p>
+        <p class="intro">Score yes or no on each.</p>
 
         <div class="factor-grid">
             <div class="factor">
@@ -214,7 +194,7 @@
                 <div class="factor-num">02</div>
                 <div class="factor-content">
                     <h3>Missing HSTS on customer-facing hosts</h3>
-                    <p>One web-server config line. Industry standard since 2012. We scanned 1,180 Nigerian sites: 64% are missing it.</p>
+                    <p>One web-server config line. Industry standard since 2012. Across 1,180 live hosts at 20 large Nigerian organisations (April 2026), 64% had no HSTS.</p>
                     <div class="factor-question">→ Does your site send Strict-Transport-Security headers?</div>
                 </div>
             </div>
@@ -241,7 +221,7 @@
                 <div class="factor-num">05</div>
                 <div class="factor-content">
                     <h3>Credentials in code repositories</h3>
-                    <p>Many of the Nigerian fintechs we have disclosed to had this: a developer committed an .env file to a public GitHub repo. Live credentials inside.</p>
+                    <p>A common cause of leaks: a developer commits an .env file with live credentials to a public GitHub repo.</p>
                     <div class="factor-question">→ Has anyone on your team EVER committed an .env file?</div>
                 </div>
             </div>
@@ -250,7 +230,7 @@
                 <div class="factor-num">06</div>
                 <div class="factor-content">
                     <h3>No culture of breach notification</h3>
-                    <p>NDPA 2023 mandates notification within 72 hours of awareness. Most Nigerian breaches in 2025-2026 stayed silent or were leaked by media first.</p>
+                    <p>NDPA 2023 mandates notification within 72 hours of awareness. Many breaches only come to light through the media, not the company.</p>
                     <div class="factor-question">→ If a breach happened today, do you have a 72-hour process?</div>
                 </div>
             </div>
@@ -271,7 +251,7 @@
             </div>
             <div class="score-row high">
                 <div class="score-label">3-4</div>
-                <div class="score-text"><strong>HIGH</strong> - Sterling-class risk profile. Act this week.</div>
+                <div class="score-text"><strong>HIGH</strong> - High risk profile. Act this week.</div>
             </div>
             <div class="score-row crit">
                 <div class="score-label">5-6</div>
@@ -280,31 +260,19 @@
         </div>
     </section>
 
-    <section class="container snapshot-promo">
-        <div class="snapshot-card">
-            <div class="snapshot-card-inner">
-                <span class="snapshot-tag">FOR HIGH + CRITICAL SCORES</span>
-                <h3>Want a per-organization <span>deep audit?</span></h3>
-                <p class="lead">Securva Snapshot Pro: \$49. See what is inside on the Snapshot page.</p>
-                <a href="/snapshot" class="snapshot-cta">See Snapshot Pro →</a>
-            </div>
-        </div>
-    </section>
-
     <footer>
-        <div>Securva: free, fast, NDPA-compliant security scanning for Nigerian websites.</div>
+        <div>Securva is the security practice of <a href="https://blessedops.com" target="_blank" rel="noopener">BlessedOps Group</a>, led by Kingsley Olukanni. <a href="https://pejji.com" target="_blank" rel="noopener">Pejji</a> is our sister web agency. &middot; <a href="/privacy">Privacy</a></div>
         <div class="links">
             <a href="/">Home</a>
             <a href="/research/">Research</a>
-            <a href="/blog/">Blog</a>
-            <a href="/snapshot">Snapshot</a>
+            <a href="/#blog">Blog</a>
             <a href="mailto:hello@securva.net">Email us</a>
         </div>
     </footer>
 
     <script>
         (function(){
-            var form = document.getElementById('checklist-form');
+            var form = document.getElementById('checklist-form'); if (!form) return;
             var success = document.getElementById('form-success');
             if(!form) return;
             form.addEventListener('submit', function(e){

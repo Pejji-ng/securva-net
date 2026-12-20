@@ -116,11 +116,10 @@
       </button>
       <div class="snav__menu" id="snav-menu">
         <a href="/#scanner">Scan</a>
-        <a href="/snapshot">Snapshot</a>
         <a href="/research/">Research</a>
         <a href="/mcp-top-10/">MCP Top 10</a>
         <a href="/research/disclosures">Disclosures</a>
-        <a href="/blog/">Blog</a>
+        <a href="/#blog">Blog</a>
         <a href="/book" class="snav__cta">Free security review</a>
       </div>
     </nav>
@@ -142,7 +141,7 @@
         <div class="hero-label">MCP / AI-tool security</div>
         <h1>The MCP Security <span>Top 10</span></h1>
         <p class="subtitle">The Model Context Protocol wires LLMs and agents into real tools, data, and credentials. The risks that actually bite are not exotic - they are the boring, high-blast-radius ones that recur across almost every gateway and server. This is our working Top 10, ranked by business impact, not by CVSS.</p>
-        <div class="updated">Updated 2026-10-29 &middot; Securva AI/MCP security practice &middot; Questions: <a href="mailto:hello@securva.net" style="color:var(--accent);text-decoration:none">hello@securva.net</a></div>
+        <div class="updated">Updated 2026-10-29 &middot; By Kingsley Olukanni, Securva &middot; <a href="/research/disclosures" style="color:var(--accent)">our published CVEs</a> &middot; Questions: <a href="mailto:hello@securva.net" style="color:var(--accent);text-decoration:none">hello@securva.net</a></div>
 
         <h2>How to read this</h2>
         <p>An MCP server or AI gateway is, in security terms, a <strong>credential store with an API in front of it</strong>. It holds the keys and OAuth tokens your agents use, routes to every tool and data source you have connected, and is often stood up by one engineer with no security review. That is why a single weak default here is rarely "one bug" - it is org-wide blast radius: theft of every credential the component holds, access to every system those credentials reach, and in multi-tenant setups, cross-customer exposure.</p>
@@ -155,7 +154,7 @@
             <div class="risk-tags"><span class="risk-tag impact-high">High impact</span><span class="risk-tag money">Cross-tenant</span></div>
             <p class="lead">Many MCP servers and gateways issue resumable sessions keyed by a session ID (for SSE / streamable-HTTP transports, reconnects, long-running agents). The flaw: on resume, the server looks the session up by its ID and serves it <strong>without re-checking that the caller is the same authenticated subject the session was created for</strong>. Anyone who obtains, guesses, or forges a session ID inherits another user's authenticated session - a confused-deputy at the protocol layer. A sibling failure is signing/encrypting session IDs with a shared or default secret, which lets an attacker forge valid IDs outright.</p>
             <p class="why"><strong>Why it matters:</strong> a session is an authenticated channel to tools and data. Hijacking one means acting as the victim - reading their data, invoking their tools - with full attribution to them. In a multi-tenant gateway this is a cross-customer breach, the worst outcome for a SaaS: mass regulatory exposure and notification cost, and it is hard to detect because the action looks legitimate.</p>
-            <p class="fix"><strong>Check / mitigate:</strong> on every resume, re-derive the subject from the trusted auth layer (verified JWT / gateway-set header, never the client-supplied bearer alone) and hard-fail on mismatch; use random per-install session secrets, never a shipped default; apply the check uniformly across all transports and verbs. The leading gateways already do this - bind an owner fingerprint to each session and reject on mismatch - so there is no excuse to ship it open.</p>
+            <p class="fix"><strong>Check / mitigate:</strong> on every resume, re-derive the subject from the trusted auth layer (verified JWT / gateway-set header, never the client-supplied bearer alone) and hard-fail on mismatch; use random per-install session secrets, never a shipped default; apply the check uniformly across all transports and verbs. Well-run gateways already do this - bind an owner fingerprint to each session and reject on mismatch - so there is no excuse to ship it open.</p>
         </div>
 
         <div class="risk">
@@ -178,7 +177,7 @@
             <div class="risk-head"><span class="risk-rank">A4</span><span class="risk-title">SSRF via tool / connector outbound fetch</span></div>
             <div class="risk-tags"><span class="risk-tag impact-high">High impact</span><span class="risk-tag money">Cloud creds</span></div>
             <p class="lead">A tool or gateway fetches a URL that the caller or configuration influences - an image URL, a webhook, a "fetch this page" tool, a registered server address, an OCI/registry pull - with only a scheme check and no egress controls. The request can be pointed at internal services or at the cloud instance-metadata endpoint (<code>169.254.169.254</code>).</p>
-            <p class="why"><strong>Why it matters:</strong> pointing the fetch at instance metadata lets an attacker steal the component's cloud role credentials - and the gateway's role is usually broad. That is a direct path from "my agent can summarize a web page" to "attacker has our cloud account." It is also the most common single class across self-hosted AI gateways today.</p>
+            <p class="why"><strong>Why it matters:</strong> pointing the fetch at instance metadata lets an attacker steal the component's cloud role credentials - and the gateway's role is usually broad. That is a direct path from "my agent can summarize a web page" to "attacker has our cloud account." It is one of the most common classes we see in self-hosted AI gateways.</p>
             <p class="fix"><strong>Check / mitigate:</strong> egress allowlist; block RFC-1918 + link-local + the metadata IP; pin the resolved IP for the life of the request to defeat DNS rebinding; disable or strictly validate redirects; at the instance level, require IMDSv2 with a low hop limit as defense in depth.</p>
         </div>
 
@@ -239,7 +238,7 @@
         <div class="cta-box">
             <div class="cta-box-inner">
                 <h3>Running MCP servers or an AI gateway in front of real data?</h3>
-                <p>We audit the AI/MCP layer the way attackers actually approach it, and hand you a prioritized, proven remediation plan plus an attestation you can give enterprise security reviewers. Scoped to your stack - gateways, MCP servers, agent tools, and the credentials they hold.</p>
+                <p>We audit the AI/MCP layer the way attackers actually approach it, and hand you a prioritized, proven remediation plan plus a written report you can share with security reviewers. Scoped to your stack - gateways, MCP servers, agent tools, and the credentials they hold.</p>
                 <a href="mailto:hello@securva.net?subject=MCP%20%2F%20AI-gateway%20security%20audit" class="cta-btn">Book an MCP security audit &rarr;</a>
             </div>
         </div>
