@@ -1,176 +1,43 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Securva | We find the holes security patches leave behind</title>
-<meta name="description" content="Securva finds the gaps that security fixes leave behind. 8 published CVEs, 4 rated High, including Amazon Q Developer. Led by Kingsley Olukanni.">
-
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Securva | Kingsley Olukanni's security research</title>
+<meta name="description" content="Kingsley Olukanni reads security patches and finds what they missed. 8 published CVEs, 4 rated High, including Amazon Q Developer.">
 <link rel="canonical" href="https://securva.net/">
-<meta property="og:title" content="Securva | We find the holes security patches leave behind">
-<meta property="og:description" content="Securva finds the gaps that security fixes leave behind. 8 published CVEs, 4 rated High, including Amazon Q Developer. Led by Kingsley Olukanni.">
+<meta property="og:title" content="Securva | Kingsley Olukanni's security research">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://securva.net/">
-<meta name="theme-color" content="#F4F0E6">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F4F0E6'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='44' text-anchor='middle' fill='%2318160F'%3ES%3C/text%3E%3Crect x='12' y='52' width='40' height='3' fill='%23B3261E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
-</head>
-<body>
-<div class="wrap">
-<header class="top">
-  <a class="mark" href="/">Securv<i>a</i></a>
-  <nav class="nav" aria-label="Main"><a href="/#findings">Findings</a><a href="/how-we-work/">How we work</a><a href="/contact/">Contact</a></nav>
-</header>
-
+<meta name="theme-color" content="#0C0B0A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/alt.css"></head>
+<body><div class="w">
+<header class="top"><a class="m" href="/">securv<b>a</b></a><nav><a href="#log">the log</a><a href="#rules">rules</a><a href="#contact">contact</a></nav></header>
 <main>
 <section class="hero">
-  <div>
-    <div class="eyebrow rise">Security research &middot; Calgary</div>
-    <h1 class="rise d1">We find the holes that security patches <em>leave behind.</em></h1>
-    <p class="lede rise d2">When a project ships a security fix, we read the fix and look for what it missed: the other code path, the sister project, the fork that never got the patch. Every one of our 8 published CVEs came from a gap like that.</p>
-    <div class="ctas rise d3"><a class="btn" href="#findings">See the findings</a><a class="btn ghost" href="/contact/">Get in touch</a></div>
-  </div>
-  <aside class="margin-notes rise d4" aria-label="Track record">
-    <div><b>8</b>published CVEs</div>
-    <div><b class="r">4</b>rated High</div>
-    <div><b>7/8</b>in code that had already been "fixed"</div>
-  </aside>
+ <div class="who in"><span class="prompt">$</span> whoami <b>kingsley olukanni</b> &middot; calgary</div>
+ <h1 class="in i1">I read security patches. Then I find <i>what they missed.</i></h1>
+ <p class="in i2">Securva is my research practice. When a project ships a fix, I check the paths it did not touch: the other driver, the feed endpoint, the fork that never got the patch. <b>All 8 of my published CVEs started that way.</b> Every one is credited by the people who maintain the software.</p>
+ <div class="cta in i3"><a class="btn r" href="#log">Read the log</a><a class="btn" href="https://babakizo.com" rel="noopener">The person behind it</a></div>
+ <div class="tally in i4"><div><b>8</b><span>published CVEs</span></div><div><b>4</b><span>rated High</span></div><div><b>7/8</b><span>in code already "fixed"</span></div><div><b>2026</b><span>first CVE, June</span></div></div>
 </section>
-
-<section class="sec" id="findings">
-  <div class="sec-head">
-    <div class="eyebrow">The findings</div>
-    <div><h2>Eight fixes, and <em>what each one missed</em></h2>
-    <p class="lede" style="margin-top:14px">Each finding was reproduced on our own copy of the software, reported privately, fixed by the maintainers, and published by them with our credit. Links go to the maintainers' own advisories.</p></div>
-  </div>
-  <ol class="ledger">
-<li class="entry">
-  <div class="entry-meta"><span class="n">01</span>Incomplete fix<br><span class="sev high">High 7.8</span></div>
-  <div>
-    <div class="proj">Amazon Q Developer &middot; Language Servers for AWS</div>
-    <h3>An AI coding assistant could write files outside your project</h3>
-    <div class="diff">
-      <p class="fix"><span class="lbl">The fix</span>CVE-2026-12958 made the assistant's file tools check symlinks before writing.</p>
-      <p class="gap"><span class="lbl">What it missed</span>A dangling symlink, one pointing at a file that does not exist yet, slipped past the check. The tools could create or overwrite files outside the workspace without asking. AWS fixed it in language server 1.74.0.</p>
-    </div>
-    <div class="links"><a href="https://github.com/Amazon-Q-Developer/language-servers/security/advisories/GHSA-m5cv-9xgc-5v4v" rel="noopener">CVE-2026-137935 &#8599;</a></div>
-    <p class="credit">Credited as finder by AWS.</p>
-  </div>
-</li><li class="entry">
-  <div class="entry-meta"><span class="n">02</span>Incomplete fix<br><span class="sev high">High 8.5</span></div>
-  <div>
-    <div class="proj">Canonical LXD</div>
-    <h3>A virtual machine template could reach files on the host</h3>
-    <div class="diff">
-      <p class="fix"><span class="lbl">The fix</span>An earlier fix stopped template-path traversal in the container driver.</p>
-      <p class="gap"><span class="lbl">What it missed</span>The same fix was never ported to the virtual-machine (QEMU) driver. Through that gap a template path could read and write files on the host, including root-owned ones.</p>
-    </div>
-    <div class="links"><a href="https://github.com/canonical/lxd/security/advisories/GHSA-9hcm-hxh5-7xxh" rel="noopener">CVE-2026-16033 &#8599;</a></div>
-    <p class="credit">Credited by Canonical.</p>
-  </div>
-</li><li class="entry">
-  <div class="entry-meta"><span class="n">03</span>Incomplete fix<br><span class="sev high">High 8.5</span></div>
-  <div>
-    <div class="proj">Incus</div>
-    <h3>The same host-file gap, in the sister project</h3>
-    <div class="diff">
-      <p class="fix"><span class="lbl">The fix</span>Incus shares the LXD driver code, including the container-only fix.</p>
-      <p class="gap"><span class="lbl">What it missed</span>The virtual-machine driver had the same missing check, so Incus published its own advisory for the same gap.</p>
-    </div>
-    <div class="links"><a href="https://github.com/lxc/incus/security/advisories/GHSA-4qxq-p5hm-3q3p" rel="noopener">CVE-2026-81497 &#8599;</a></div>
-    <p class="credit">Credited by the Incus maintainers.</p>
-  </div>
-</li><li class="entry">
-  <div class="entry-meta"><span class="n">04</span>Incomplete fix<br><span class="sev high">High 8.2</span></div>
-  <div>
-    <div class="proj">File Browser</div>
-    <h3>An upload-only user could delete any file, and the database</h3>
-    <div class="diff">
-      <p class="fix"><span class="lbl">The fix</span>A prior symlink CVE was patched.</p>
-      <p class="gap"><span class="lbl">What it missed</span>A user allowed only to create files could still delete files anywhere on the server, including the app's own database, wiping every account and locking the owner out.</p>
-    </div>
-    <div class="links"><a href="https://github.com/filebrowser/filebrowser/security/advisories/GHSA-fmm7-x4gx-8jhr" rel="noopener">CVE-2026-55667 &#8599;</a></div>
-    <p class="credit">Credited by the maintainers.</p>
-  </div>
-</li><li class="entry">
-  <div class="entry-meta"><span class="n">05</span>Fix that never reached a fork<br><span class="sev mod">Moderate</span></div>
-  <div>
-    <div class="proj">OpenBao</div>
-    <h3>A deny rule was skipped for LIST requests</h3>
-    <div class="diff">
-      <p class="fix"><span class="lbl">The fix</span>HashiCorp Vault had fixed this policy bug upstream.</p>
-      <p class="gap"><span class="lbl">What it missed</span>The fix never reached the OpenBao fork. An explicit deny on a sensitive path was not applied to LIST when a parent path allowed listing.</p>
-    </div>
-    <div class="links"><a href="https://github.com/openbao/openbao/security/advisories/GHSA-xp3c-3jw3-4vcr" rel="noopener">CVE-2026-63131 &#8599;</a></div>
-    <p class="credit">Credited by the maintainers.</p>
-  </div>
-</li><li class="entry">
-  <div class="entry-meta"><span class="n">06</span>Incomplete fix<br><span class="sev mod">Moderate 5.3</span></div>
-  <div>
-    <div class="proj">PyJWT</div>
-    <h3>Made-up key IDs forced endless uncached fetches</h3>
-    <div class="diff">
-      <p class="fix"><span class="lbl">The fix</span>CVE-2026-48524 patched a denial-of-service path in key fetching.</p>
-      <p class="gap"><span class="lbl">What it missed</span>Any unknown key ID still forced a fresh, uncached request to the key endpoint, with no rate limit. A stream of fake IDs became a stream of outbound requests.</p>
-    </div>
-    <div class="links"><a href="https://github.com/jpadilla/pyjwt/security/advisories/GHSA-2gx3-rcp4-g85q" rel="noopener">CVE-2026-101917 &#8599;</a></div>
-    <p class="credit">Credited by the maintainers.</p>
-  </div>
-</li><li class="entry">
-  <div class="entry-meta"><span class="n">07</span>Incomplete fix<br><span class="sev mod">Moderate 5.3</span></div>
-  <div>
-    <div class="proj">form-data &middot; Node.js</div>
-    <h3>Unescaped multipart headers allowed injection</h3>
-    <div class="diff">
-      <p class="fix"><span class="lbl">The fix</span>CVE-2026-12143 fixed one header-injection path.</p>
-      <p class="gap"><span class="lbl">What it missed</span>A part's Content-Type and custom header names and values were still not escaped, so outside input could inject extra headers or parts into a request.</p>
-    </div>
-    <div class="links"><a href="https://github.com/form-data/form-data/security/advisories/GHSA-wxgx-7vwv-qx7f" rel="noopener">CVE-2026-145492 &#8599;</a></div>
-    <p class="credit">Co-credited with other researchers who reported the same issue.</p>
-  </div>
-</li><li class="entry">
-  <div class="entry-meta"><span class="n">08</span>Incomplete fix<br><span class="sev mod">Moderate 4.3</span></div>
-  <div>
-    <div class="proj">Gitea</div>
-    <h3>An issues-only token could read private commit history</h3>
-    <div class="diff">
-      <p class="fix"><span class="lbl">The fix</span>A recent fix tightened what scoped API tokens can reach.</p>
-      <p class="gap"><span class="lbl">What it missed</span>The RSS and Atom feed endpoints were left out. A token with no code access could still pull a private repository's commit messages, hashes and committer emails.</p>
-    </div>
-    <div class="links"><a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-3pww-vcvm-3gmj" rel="noopener">CVE-2026-27761 &#8599;</a></div>
-    <p class="credit">Credited by the maintainers.</p>
-  </div>
-</li>
-  </ol>
+<section class="sec" id="log">
+ <div class="lab">$ git log --reverse-chronological securva</div>
+ <h2>The path so far, <i>one commit at a time.</i></h2>
+ <ol class="log"><li class="now"><div class="h">HEAD<span class="d">Dec 2026</span></div><div class="t">Securva, rebuilt around one idea</div><div class="b">Finding the holes that security patches leave behind, and showing the work, not a product list.</div></li><li class=""><div class="h">CVE-2026-145492<span class="d">8 Dec 2026</span></div><div class="t">form-data (npm)<span class="tag M">Moderate 5.3</span></div><div class="b">An earlier fix escaped field names and filenames, but <em>left every other part header as-is</em>. CRLF injection. Co-credited. &middot; <a href="https://github.com/form-data/form-data/security/advisories/GHSA-wxgx-7vwv-qx7f" rel="noopener">advisory</a></div></li><li class="hi"><div class="h">CVE-2026-137935<span class="d">1 Dec 2026</span></div><div class="t">Amazon Q Developer, AWS<span class="tag H">High 7.8</span></div><div class="b">AWS had fixed a symlink escape in the AI assistant's file tools. <em>A dangling symlink still got out.</em> Credited as finder by AWS. &middot; <a href="https://github.com/Amazon-Q-Developer/language-servers/security/advisories/GHSA-m5cv-9xgc-5v4v" rel="noopener">advisory</a></div></li><li class=""><div class="h">CVE-2026-101917<span class="d">11 Sep 2026</span></div><div class="t">PyJWT<span class="tag M">Moderate 5.3</span></div><div class="b">A denial-of-service fix still let <em>made-up key IDs force uncached fetches</em>, one per request. &middot; <a href="https://github.com/jpadilla/pyjwt/security/advisories/GHSA-2gx3-rcp4-g85q" rel="noopener">advisory</a></div></li><li class="hi"><div class="h">CVE-2026-16033 + CVE-2026-81497<span class="d">30-31 Jul 2026</span></div><div class="t">Canonical LXD and Incus<span class="tag H">High 8.5</span></div><div class="b">A path-traversal fix reached the container driver <em>but never the virtual-machine driver</em>. Host files exposed in both sister projects. &middot; <a href="https://github.com/canonical/lxd/security/advisories/GHSA-9hcm-hxh5-7xxh" rel="noopener">advisory</a></div></li><li class=""><div class="h">CVE-2026-63131<span class="d">14 Jul 2026</span></div><div class="t">OpenBao<span class="tag M">Moderate</span></div><div class="b">HashiCorp Vault fixed a deny-rule bug upstream. <em>The fix never reached the fork.</em> &middot; <a href="https://github.com/openbao/openbao/security/advisories/GHSA-xp3c-3jw3-4vcr" rel="noopener">advisory</a></div></li><li class="hi"><div class="h">CVE-2026-55667<span class="d">23 Jun 2026</span></div><div class="t">File Browser<span class="tag H">High 8.2</span></div><div class="b">After a symlink CVE was patched, <em>an upload-only user could still delete any file</em>, database included. &middot; <a href="https://github.com/filebrowser/filebrowser/security/advisories/GHSA-fmm7-x4gx-8jhr" rel="noopener">advisory</a></div></li><li class=""><div class="h">CVE-2026-27761<span class="d">21 Jun 2026</span></div><div class="t">Gitea: the first CVE<span class="tag M">Moderate 4.3</span></div><div class="b">A token-scope fix <em>missed the RSS and Atom feeds</em>, exposing private commit history. &middot; <a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-3pww-vcvm-3gmj" rel="noopener">advisory</a></div></li><li class=""><div class="h">init<span class="d">Before 2026</span></div><div class="t">Self-taught, building in public</div><div class="b">Worker to owner, one finding at a time. The full story lives on <a href="https://babakizo.com">babakizo.com</a>.</div></li></ol>
 </section>
-
-<section class="sec">
-  <div class="sec-head">
-    <div class="eyebrow">The method</div>
-    <div><h2>Read the fix. <em>Find the gap.</em> Tell the maintainer.</h2></div>
-  </div>
-  <div class="steps">
-    <div class="step"><div class="k">01</div><h3>Read the fix</h3><p>Start from a published security fix and work out exactly what it changed, and what it assumed.</p></div>
-    <div class="step"><div class="k">02</div><h3>Find the gap</h3><p>Check the paths the fix did not touch: another driver, another endpoint, a sister project, a fork.</p></div>
-    <div class="step"><div class="k">03</div><h3>Prove it, privately</h3><p>Reproduce it on our own copy, report it to the maintainers, and wait for their fix before anything is public.</p></div>
-  </div>
-  <p style="margin-top:26px"><a href="/how-we-work/">More on how we work &rarr;</a></p>
+<section class="sec" id="rules">
+ <div class="lab">$ cat RULES.md</div>
+ <h2>How I work</h2>
+ <div class="rules">
+  <div><b>Own copies only</b><span>I test on my own install of the software, never on someone else's live systems without written permission.</span></div>
+  <div><b>Maintainers first</b><span>Every finding goes privately to the people who can fix it, and waits for their fix.</span></div>
+  <div><b>Their advisory, their credit</b><span>Nothing goes public until the maintainers publish. Every claim here links to their page.</span></div>
+  <div><b>No attack recipes</b><span>I write about what was fixed and why it matters, never a how-to for hitting people who have not updated.</span></div>
+ </div>
 </section>
-
-<section class="sec">
-  <div class="sec-head">
-    <div class="eyebrow">Work with us</div>
-    <div><h2>Shipping a security fix? <em>Let us read it.</em></h2>
-    <p class="lede" style="margin-top:14px">We take on a small number of reviews. Tell us what you are working on and Kingsley will reply within 3 working days.</p>
-    <div class="ctas" style="margin-top:22px"><a class="btn" href="/contact/">Contact us</a></div></div>
-  </div>
+<section class="end" id="contact">
+ <div class="lab">$ ./contact</div>
+ <h2>Shipping a security fix? <i>Let me read it.</i></h2>
+ <p>I take on a small number of reviews alongside my own research. Tell me what you are working on and I will reply within 3 working days.</p>
+ <div class="cta"><a class="btn r" href="/contact/">Get in touch</a><a class="btn" href="mailto:hello@securva.net">hello@securva.net</a></div>
 </section>
 </main>
-<footer class="foot">
-  <div>Securva is the security practice of <a href="https://blessedops.com" rel="noopener">BlessedOps Group</a>, led by <a href="https://babakizo.com" rel="noopener">Kingsley Olukanni</a>. <a href="https://pejji.com" rel="noopener">Pejji</a> is our sister web agency.</div>
-  <div><a href="mailto:hello@securva.net">hello@securva.net</a> &middot; <a href="/privacy">Privacy</a></div>
-</footer>
-</div>
-</body>
-</html>
+<footer class="foot"><span>Securva is the security practice of BlessedOps Group, led by Kingsley Olukanni. Pejji is our sister web agency.</span><span><a href="/privacy">privacy</a> &middot; <a href="https://babakizo.com">babakizo.com</a></span></footer>
+</div></body></html>
